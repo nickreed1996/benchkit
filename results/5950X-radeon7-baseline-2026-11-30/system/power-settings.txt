@@ -1,0 +1,8 @@
+scaling_driver: acpi-cpufreq
+governor: schedutil
+epp: 
+boost: 1
+thp: always [madvise] never
+swappiness: 60
+gpu_power_cap_w: 250
+gpu_perf_level: auto

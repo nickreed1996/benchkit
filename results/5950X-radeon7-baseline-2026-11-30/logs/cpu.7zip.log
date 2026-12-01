@@ -1,0 +1,162 @@
+### 2026-12-01T05:12:06+00:00 cpu.7zip
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt1
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4760  4754  4767  4789  4790  4790  4787
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:    437 MB,  # Benchmark threads:      1
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      10442   100  10117  10159  |      71885   100   6133   6138
+23:       8201    99   8412   8356  |      71495   100   6170   6189
+24:       6819   100   7338   7333  |      70861   100   6229   6221
+25:       6108   100   6968   6974  |      69735   100   6218   6207
+----------------------------------  | ------------------------------
+Avr:      7892   100   8209   8205  |      70994   100   6187   6188
+Tot:             100   7198   7197
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt2
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4699  4711  4758  4784  4790  4790  4790
+2T CPU Freq (MHz): 200% 4759   200% 4753  
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:    444 MB,  # Benchmark threads:      2
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      18878   159  11562  18365  |     143717   200   6144  12271
+23:      18170   172  10784  18514  |     143080   200   6192  12385
+24:      18156   189  10342  19522  |     141827   200   6229  12451
+25:      17378   188  10530  19842  |     139574   200   6204  12423
+----------------------------------  | ------------------------------
+Avr:     18145   177  10805  19060  |     142050   200   6192  12382
+Tot:             188   8498  15721
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt4
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4668  4684  4702  4751  4757  4763  4765
+4T CPU Freq (MHz): 396% 4664   400% 4685  
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:    889 MB,  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      36981   319  11294  35975  |     281589   398   6030  24023
+23:      36054   365  10074  36735  |     279315   398   6069  24169
+24:      34587   376   9880  37189  |     276893   400   6078  24299
+25:      33155   371  10200  37855  |     271530   398   6075  24166
+----------------------------------  | ------------------------------
+Avr:     35194   358  10362  36939  |     277332   399   6063  24164
+Tot:             378   8212  30551
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt8
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4799  4809  4814  4815  4827  4864  4864
+8T CPU Freq (MHz): 798% 4645   801% 4632  
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:   1779 MB,  # Benchmark threads:      8
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      69546   706   9578  67655  |     551944   798   5899  47065
+23:      65976   759   8855  67222  |     548854   796   5962  47477
+24:      62921   757   8932  67654  |     538099   791   5968  47213
+25:      59581   736   9244  68028  |     518354   785   5878  46122
+----------------------------------  | ------------------------------
+Avr:     64506   740   9152  67640  |     539312   792   5927  46969
+Tot:             766   7540  57304
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt16
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4701  4708  4713  4715  4747  4764  4765
+16T CPU Freq (MHz): 1595% 4600   1597% 4569  
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:   3559 MB,  # Benchmark threads:     16
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     113188  1465   7517 110109  |    1053859  1582   5680  89862
+23:     101605  1508   6867 103523  |    1041905  1581   5702  90132
+24:      97217  1532   6825 104528  |    1033659  1595   5687  90695
+25:      94699  1507   7176 108124  |     994304  1574   5622  88464
+----------------------------------  | ------------------------------
+Avr:    101677  1503   7096 106571  |    1030932  1583   5673  89788
+Tot:            1543   6385  98180
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:32 OPEN_MAX:1024
+
+ mt32
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen 9 5950X 16-Core Processor (A20F10) 
+
+1T CPU Freq (MHz):  4845  4885  4893  4906  4958  4990  4990
+16T CPU Freq (MHz): 1598% 4595   1597% 4556  
+
+RAM size:  128728 MB,  # CPU hardware threads:  32
+RAM usage:   7119 MB,  # Benchmark threads:     32
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     142304  2876   4813 138433  |    1623631  3161   4379 138430
+23:     121930  2695   4609 124233  |    1608763  3181   4375 139180
+24:     115040  2664   4643 123692  |    1574779  3167   4363 138182
+25:     110240  2628   4790 125868  |    1528398  3152   4315 135982
+----------------------------------  | ------------------------------
+Avr:    122379  2716   4714 128057  |    1583893  3165   4358 137943
+Tot:            2941   4536 133000

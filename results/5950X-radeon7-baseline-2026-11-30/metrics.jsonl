@@ -1,0 +1,186 @@
+{"test":"cpu.sysbench","metric":"events/s t=1","value":2241.15,"unit":"events/s","better":"higher","params":"","time":1796101870}
+{"test":"cpu.sysbench","metric":"events/s t=1","value":2156.59,"unit":"events/s","better":"higher","params":"","time":1796101880}
+{"test":"cpu.sysbench","metric":"events/s t=1","value":2151.25,"unit":"events/s","better":"higher","params":"","time":1796101890}
+{"test":"cpu.sysbench","metric":"events/s t=32","value":35320.65,"unit":"events/s","better":"higher","params":"","time":1796101900}
+{"test":"cpu.sysbench","metric":"events/s t=32","value":35297.44,"unit":"events/s","better":"higher","params":"","time":1796101910}
+{"test":"cpu.sysbench","metric":"events/s t=32","value":35212.00,"unit":"events/s","better":"higher","params":"","time":1796101920}
+{"test":"cpu.7zip","metric":"total MIPS t=1","value":7197,"unit":"MIPS","better":"higher","params":"","time":1796101948}
+{"test":"cpu.7zip","metric":"compress MIPS t=1","value":8205,"unit":"MIPS","better":"higher","params":"","time":1796101948}
+{"test":"cpu.7zip","metric":"decompress MIPS t=1","value":6188,"unit":"MIPS","better":"higher","params":"","time":1796101948}
+{"test":"cpu.7zip","metric":"total MIPS t=2","value":15721,"unit":"MIPS","better":"higher","params":"","time":1796101964}
+{"test":"cpu.7zip","metric":"compress MIPS t=2","value":19060,"unit":"MIPS","better":"higher","params":"","time":1796101964}
+{"test":"cpu.7zip","metric":"decompress MIPS t=2","value":12382,"unit":"MIPS","better":"higher","params":"","time":1796101964}
+{"test":"cpu.7zip","metric":"total MIPS t=4","value":30551,"unit":"MIPS","better":"higher","params":"","time":1796101980}
+{"test":"cpu.7zip","metric":"compress MIPS t=4","value":36939,"unit":"MIPS","better":"higher","params":"","time":1796101980}
+{"test":"cpu.7zip","metric":"decompress MIPS t=4","value":24164,"unit":"MIPS","better":"higher","params":"","time":1796101980}
+{"test":"cpu.7zip","metric":"total MIPS t=8","value":57304,"unit":"MIPS","better":"higher","params":"","time":1796101998}
+{"test":"cpu.7zip","metric":"compress MIPS t=8","value":67640,"unit":"MIPS","better":"higher","params":"","time":1796101998}
+{"test":"cpu.7zip","metric":"decompress MIPS t=8","value":46969,"unit":"MIPS","better":"higher","params":"","time":1796101998}
+{"test":"cpu.7zip","metric":"total MIPS t=16","value":98180,"unit":"MIPS","better":"higher","params":"","time":1796102017}
+{"test":"cpu.7zip","metric":"compress MIPS t=16","value":106571,"unit":"MIPS","better":"higher","params":"","time":1796102017}
+{"test":"cpu.7zip","metric":"decompress MIPS t=16","value":89788,"unit":"MIPS","better":"higher","params":"","time":1796102017}
+{"test":"cpu.7zip","metric":"total MIPS t=32","value":133000,"unit":"MIPS","better":"higher","params":"","time":1796102043}
+{"test":"cpu.7zip","metric":"compress MIPS t=32","value":128057,"unit":"MIPS","better":"higher","params":"","time":1796102043}
+{"test":"cpu.7zip","metric":"decompress MIPS t=32","value":137943,"unit":"MIPS","better":"higher","params":"","time":1796102043}
+{"test":"cpu.openssl","metric":"sha256 MB/s t=1","value":2354.8,"unit":"MB/s","better":"higher","params":"","time":1796102056}
+{"test":"cpu.openssl","metric":"aes-256-gcm MB/s t=1","value":5792.5,"unit":"MB/s","better":"higher","params":"","time":1796102061}
+{"test":"cpu.openssl","metric":"rsa4096 sign/s t=1","value":318.800000,"unit":"sign/s","better":"higher","params":"","time":1796102071}
+{"test":"cpu.openssl","metric":"sha256 MB/s t=32","value":64209.9,"unit":"MB/s","better":"higher","params":"","time":1796102076}
+{"test":"cpu.openssl","metric":"aes-256-gcm MB/s t=32","value":77921.9,"unit":"MB/s","better":"higher","params":"","time":1796102081}
+{"test":"cpu.openssl","metric":"rsa4096 sign/s t=32","value":4877.380440,"unit":"sign/s","better":"higher","params":"","time":1796102091}
+{"test":"cpu.stress-ng","metric":"cpu bogo-ops/s t=1","value":2139.12,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102114}
+{"test":"cpu.stress-ng","metric":"cpu bogo-ops/s t=32","value":47431.06,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102129}
+{"test":"cpu.stress-ng","metric":"matrix bogo-ops/s t=1","value":3954.16,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102144}
+{"test":"cpu.stress-ng","metric":"matrix bogo-ops/s t=32","value":79650.98,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102159}
+{"test":"cpu.stress-ng","metric":"vecmath bogo-ops/s t=1","value":6379.61,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102175}
+{"test":"cpu.stress-ng","metric":"vecmath bogo-ops/s t=32","value":133800.87,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102190}
+{"test":"cpu.stress-ng","metric":"cache bogo-ops/s t=1","value":950197.41,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102205}
+{"test":"cpu.stress-ng","metric":"cache bogo-ops/s t=32","value":2166093.87,"unit":"bogo-ops/s","better":"higher","params":"","time":1796102220}
+{"test":"mem.bandwidth","metric":"copy GB/s t=1","value":27.9,"unit":"GB/s","better":"higher","params":"","time":1796102233}
+{"test":"mem.bandwidth","metric":"scale GB/s t=1","value":26.4,"unit":"GB/s","better":"higher","params":"","time":1796102233}
+{"test":"mem.bandwidth","metric":"add GB/s t=1","value":30.3,"unit":"GB/s","better":"higher","params":"","time":1796102233}
+{"test":"mem.bandwidth","metric":"triad GB/s t=1","value":31.4,"unit":"GB/s","better":"higher","params":"","time":1796102233}
+{"test":"mem.bandwidth","metric":"copy GB/s t=1","value":27.8,"unit":"GB/s","better":"higher","params":"","time":1796102241}
+{"test":"mem.bandwidth","metric":"scale GB/s t=1","value":26.5,"unit":"GB/s","better":"higher","params":"","time":1796102241}
+{"test":"mem.bandwidth","metric":"add GB/s t=1","value":30.1,"unit":"GB/s","better":"higher","params":"","time":1796102241}
+{"test":"mem.bandwidth","metric":"triad GB/s t=1","value":31.3,"unit":"GB/s","better":"higher","params":"","time":1796102241}
+{"test":"mem.bandwidth","metric":"copy GB/s t=16","value":27.8,"unit":"GB/s","better":"higher","params":"","time":1796102247}
+{"test":"mem.bandwidth","metric":"scale GB/s t=16","value":28.1,"unit":"GB/s","better":"higher","params":"","time":1796102247}
+{"test":"mem.bandwidth","metric":"add GB/s t=16","value":31.6,"unit":"GB/s","better":"higher","params":"","time":1796102247}
+{"test":"mem.bandwidth","metric":"triad GB/s t=16","value":31.7,"unit":"GB/s","better":"higher","params":"","time":1796102247}
+{"test":"mem.bandwidth","metric":"copy GB/s t=16","value":27.9,"unit":"GB/s","better":"higher","params":"","time":1796102253}
+{"test":"mem.bandwidth","metric":"scale GB/s t=16","value":28.1,"unit":"GB/s","better":"higher","params":"","time":1796102253}
+{"test":"mem.bandwidth","metric":"add GB/s t=16","value":31.6,"unit":"GB/s","better":"higher","params":"","time":1796102253}
+{"test":"mem.bandwidth","metric":"triad GB/s t=16","value":31.7,"unit":"GB/s","better":"higher","params":"","time":1796102253}
+{"test":"mem.bandwidth","metric":"copy GB/s t=32","value":26.8,"unit":"GB/s","better":"higher","params":"","time":1796102259}
+{"test":"mem.bandwidth","metric":"scale GB/s t=32","value":27.0,"unit":"GB/s","better":"higher","params":"","time":1796102259}
+{"test":"mem.bandwidth","metric":"add GB/s t=32","value":30.6,"unit":"GB/s","better":"higher","params":"","time":1796102259}
+{"test":"mem.bandwidth","metric":"triad GB/s t=32","value":30.6,"unit":"GB/s","better":"higher","params":"","time":1796102259}
+{"test":"mem.bandwidth","metric":"copy GB/s t=32","value":26.8,"unit":"GB/s","better":"higher","params":"","time":1796102266}
+{"test":"mem.bandwidth","metric":"scale GB/s t=32","value":27.0,"unit":"GB/s","better":"higher","params":"","time":1796102266}
+{"test":"mem.bandwidth","metric":"add GB/s t=32","value":30.6,"unit":"GB/s","better":"higher","params":"","time":1796102266}
+{"test":"mem.bandwidth","metric":"triad GB/s t=32","value":30.6,"unit":"GB/s","better":"higher","params":"","time":1796102266}
+{"test":"mem.latency","metric":"latency ns @ 16 KiB","value":0.85,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 32 KiB","value":0.86,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 64 KiB","value":2.52,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 128 KiB","value":2.53,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 256 KiB","value":2.53,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 512 KiB","value":2.59,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 1024 KiB","value":8.21,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 2048 KiB","value":8.90,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 4096 KiB","value":9.40,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 8192 KiB","value":9.66,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 16384 KiB","value":9.79,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 32768 KiB","value":10.20,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 65536 KiB","value":48.95,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 131072 KiB","value":65.10,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 262144 KiB","value":73.33,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 524288 KiB","value":74.57,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 1048576 KiB","value":77.53,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"mem.latency","metric":"latency ns @ 2097152 KiB","value":75.58,"unit":"ns","better":"lower","params":"","time":1796102284}
+{"test":"real.kernel_build","metric":"linux 6.6.60 defconfig vmlinux -j32","value":65.544,"unit":"s","better":"lower","params":"","time":1796102366}
+{"test":"real.kernel_build","metric":"linux 6.6.60 defconfig vmlinux -j32","value":65.680,"unit":"s","better":"lower","params":"","time":1796102435}
+{"test":"real.ffmpeg","metric":"x264-medium 1080p fps","value":224.08,"unit":"fps","better":"higher","params":"","time":1796102452}
+{"test":"real.ffmpeg","metric":"x264-medium 1080p fps","value":223.16,"unit":"fps","better":"higher","params":"","time":1796102460}
+{"test":"real.ffmpeg","metric":"x265-medium 1080p fps","value":87.82,"unit":"fps","better":"higher","params":"","time":1796102467}
+{"test":"real.ffmpeg","metric":"x265-medium 1080p fps","value":88.48,"unit":"fps","better":"higher","params":"","time":1796102474}
+{"test":"real.ffmpeg","metric":"svt-av1-p8 1080p fps","value":77.74,"unit":"fps","better":"higher","params":"","time":1796102485}
+{"test":"real.ffmpeg","metric":"svt-av1-p8 1080p fps","value":78.42,"unit":"fps","better":"higher","params":"","time":1796102497}
+{"test":"real.blender-BMW27","metric":"BMW27 CPU render","value":27.138,"unit":"s","better":"lower","params":"","time":1796102533}
+{"test":"real.blender-classroom","metric":"classroom CPU render","value":181.341,"unit":"s","better":"lower","params":"","time":1796102721}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=1","value":98.960,"unit":"s","better":"lower","params":"","time":1796102828}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=2","value":51.627,"unit":"s","better":"lower","params":"","time":1796102880}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=4","value":27.837,"unit":"s","better":"lower","params":"","time":1796102908}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=8","value":15.348,"unit":"s","better":"lower","params":"","time":1796102923}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=16","value":9.347,"unit":"s","better":"lower","params":"","time":1796102933}
+{"test":"real.poker_evolve","metric":"generation (2000 bots x 100 plays) t=32","value":8.436,"unit":"s","better":"lower","params":"","time":1796102941}
+{"test":"ai.llama-8b-gpu","metric":"pp512","value":499.169859,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103005}
+{"test":"ai.llama-8b-gpu","metric":"tg128","value":60.671095,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103005}
+{"test":"ai.llama-8b-gpu","metric":"pp512 @ depth 8192","value":262.547414,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103005}
+{"test":"ai.llama-8b-gpu","metric":"tg128 @ depth 8192","value":47.683639,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103005}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":4.501305,"unit":"t/s","better":"higher","params":"t=1 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":7.525350,"unit":"t/s","better":"higher","params":"t=2 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":9.760355,"unit":"t/s","better":"higher","params":"t=4 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":10.602952,"unit":"t/s","better":"higher","params":"t=8 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":10.216307,"unit":"t/s","better":"higher","params":"t=16 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"tg128","value":9.578935,"unit":"t/s","better":"higher","params":"t=32 ngl=0","time":1796103205}
+{"test":"ai.llama-8b-cpu","metric":"pp512","value":70.226088,"unit":"t/s","better":"higher","params":"t=8 ngl=0","time":1796103258}
+{"test":"ai.llama-8b-cpu","metric":"pp512","value":113.588517,"unit":"t/s","better":"higher","params":"t=16 ngl=0","time":1796103258}
+{"test":"ai.llama-8b-cpu","metric":"pp512","value":110.544797,"unit":"t/s","better":"higher","params":"t=32 ngl=0","time":1796103258}
+{"test":"ai.llama-32b-cpu","metric":"pp512","value":25.824309,"unit":"t/s","better":"higher","params":"t=16 ngl=0","time":1796103509}
+{"test":"ai.llama-32b-cpu","metric":"tg64","value":2.474161,"unit":"t/s","better":"higher","params":"t=16 ngl=0","time":1796103509}
+{"test":"ai.llama-32b-cpu","metric":"pp512","value":24.994867,"unit":"t/s","better":"higher","params":"t=32 ngl=0","time":1796103509}
+{"test":"ai.llama-32b-cpu","metric":"tg64","value":2.322383,"unit":"t/s","better":"higher","params":"t=32 ngl=0","time":1796103509}
+{"test":"ai.llama-32b-split","metric":"pp512","value":87.954492,"unit":"t/s","better":"higher","params":"t=16 ngl=44","time":1796103563}
+{"test":"ai.llama-32b-split","metric":"tg64","value":6.081458,"unit":"t/s","better":"higher","params":"t=16 ngl=44","time":1796103563}
+{"test":"ai.llama-32b-split","metric":"pp512","value":24.764647,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103669}
+{"test":"ai.llama-32b-split","metric":"tg64","value":3.922179,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796103669}
+{"test":"ai.llama-prod","metric":"pp4096","value":253.646947,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796144503}
+{"test":"ai.llama-prod","metric":"tg128","value":12.300204,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796144503}
+{"test":"ai.llama-prod","metric":"pp4096 @ depth 32768","value":153.594208,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796144503}
+{"test":"ai.llama-prod","metric":"tg128 @ depth 32768","value":11.405506,"unit":"t/s","better":"higher","params":"t=16 ngl=99","time":1796144503}
+{"test":"ai.llama-prod-parallel","metric":"prompt t/s, 1 parallel x 2048","value":198.399323,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.llama-prod-parallel","metric":"generation t/s total, 1 parallel x 128","value":11.928343,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.llama-prod-parallel","metric":"prompt t/s, 2 parallel x 2048","value":275.897491,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.llama-prod-parallel","metric":"generation t/s total, 2 parallel x 128","value":16.442087,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.llama-prod-parallel","metric":"prompt t/s, 4 parallel x 2048","value":271.504120,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.llama-prod-parallel","metric":"generation t/s total, 4 parallel x 128","value":20.115463,"unit":"t/s","better":"higher","params":"","time":1796144625}
+{"test":"ai.whisper","metric":"encoder ms (gpu)","value":331.68,"unit":"ms","better":"lower","params":"","time":1796144634}
+{"test":"ai.whisper","metric":"transcribe 220s speech, x realtime (gpu)","value":36.69,"unit":"x realtime","better":"higher","params":"","time":1796144641}
+{"test":"ai.whisper","metric":"transcribe 220s speech, x realtime (gpu)","value":38.18,"unit":"x realtime","better":"higher","params":"","time":1796144646}
+{"test":"ai.whisper","metric":"encoder ms (cpu)","value":3334.38,"unit":"ms","better":"lower","params":"","time":1796144666}
+{"test":"ai.whisper","metric":"transcribe 220s speech, x realtime (cpu)","value":6.93,"unit":"x realtime","better":"higher","params":"","time":1796144697}
+{"test":"ai.whisper","metric":"transcribe 220s speech, x realtime (cpu)","value":6.92,"unit":"x realtime","better":"higher","params":"","time":1796144729}
+{"test":"ai.stable-diffusion","metric":"SD1.5 512x512 20 steps (vulkan)","value":10.482,"unit":"s","better":"lower","params":"","time":1796144745}
+{"test":"ai.stable-diffusion","metric":"SD1.5 512x512 20 steps (vulkan)","value":10.174,"unit":"s","better":"lower","params":"","time":1796144755}
+{"test":"ai.stable-diffusion","metric":"SD1.5 512x512 20 steps (cpu)","value":77.921,"unit":"s","better":"lower","params":"","time":1796144833}
+{"test":"ai.pytorch-cpu","metric":"matmul 4096 fp32 GFLOPS (cpu)","value":1289.08,"unit":"GFLOPS","better":"higher","params":"","time":1796144841}
+{"test":"gpu.vkpeak","metric":"fp32-scalar","value":12940.07,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"fp32-vec4","value":10899.88,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"fp16-scalar","value":6075.44,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"fp16-vec4","value":21600.56,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"fp64-scalar","value":3189.70,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"fp64-vec4","value":3183.24,"unit":"GFLOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int32-scalar","value":3753.91,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int32-vec4","value":3480.70,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int16-scalar","value":5627.78,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int16-vec4","value":18666.28,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int64-scalar","value":1149.13,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int64-vec4","value":971.80,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"int8-dotprod","value":42645.65,"unit":"GIOPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"copy-h2h","value":22.42,"unit":"GBPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"copy-h2d","value":22.39,"unit":"GBPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"copy-d2h","value":4.46,"unit":"GBPS","better":"higher","params":"","time":1796146063}
+{"test":"gpu.vkpeak","metric":"copy-d2d","value":386.60,"unit":"GBPS","better":"higher","params":"","time":1796146063}
+{"test":"disk.fio-models","metric":"seq read 1M QD32 MB/s","value":7022,"unit":"MB/s","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146097}
+{"test":"disk.fio-models","metric":"seq write 1M QD32 MB/s","value":5156,"unit":"MB/s","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146120}
+{"test":"disk.fio-models","metric":"rand read 4K QD1 IOPS","value":17554,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146143}
+{"test":"disk.fio-models","metric":"rand read 4K QD1 p99 latency us","value":55,"unit":"us","better":"lower","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146143}
+{"test":"disk.fio-models","metric":"rand read 4K QD32x4 IOPS","value":294309,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146167}
+{"test":"disk.fio-models","metric":"rand write 4K QD1 IOPS","value":35714,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146190}
+{"test":"disk.fio-models","metric":"rand write 4K QD1 p99 latency us","value":24,"unit":"us","better":"lower","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146190}
+{"test":"disk.fio-models","metric":"rand write 4K QD32x4 IOPS","value":230041,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146213}
+{"test":"disk.model-load","metric":"cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s","value":6.981,"unit":"s","better":"lower","params":"","time":1796146232}
+{"test":"disk.model-load","metric":"cold read GB/s","value":2.84,"unit":"GB/s","better":"higher","params":"","time":1796146232}
+{"test":"disk.model-load","metric":"cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s","value":6.971,"unit":"s","better":"lower","params":"","time":1796146241}
+{"test":"disk.model-load","metric":"cold read GB/s","value":2.85,"unit":"GB/s","better":"higher","params":"","time":1796146241}
+{"test":"ai.pytorch-cpu","metric":"matmul 4096 fp32 GFLOPS (cpu)","value":1302.06,"unit":"GFLOPS","better":"higher","params":"","time":1796146296}
+{"test":"ai.pytorch-cpu","metric":"matmul 1024 bf16 GFLOPS (cpu)","value":1.29,"unit":"GFLOPS","better":"higher","params":"","time":1796146314}
+{"test":"ai.pytorch-cpu","metric":"resnet50 inference bs32 fp32 img/s (cpu)","value":41.20,"unit":"img/s","better":"higher","params":"","time":1796146323}
+{"test":"disk.fio-kv-cache","metric":"seq read 1M QD32 MB/s","value":6759,"unit":"MB/s","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146357}
+{"test":"disk.fio-kv-cache","metric":"seq write 1M QD32 MB/s","value":5171,"unit":"MB/s","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146381}
+{"test":"disk.fio-kv-cache","metric":"rand read 4K QD1 IOPS","value":17088,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146404}
+{"test":"disk.fio-kv-cache","metric":"rand read 4K QD1 p99 latency us","value":53,"unit":"us","better":"lower","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146404}
+{"test":"disk.fio-kv-cache","metric":"rand read 4K QD32x4 IOPS","value":294105,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146427}
+{"test":"disk.fio-kv-cache","metric":"rand write 4K QD1 IOPS","value":33007,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146451}
+{"test":"disk.fio-kv-cache","metric":"rand write 4K QD1 p99 latency us","value":27,"unit":"us","better":"lower","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146451}
+{"test":"disk.fio-kv-cache","metric":"rand write 4K QD32x4 IOPS","value":229398,"unit":"IOPS","better":"higher","params":"Samsung SSD 980 PRO with Heatsink 1TB","time":1796146474}
+{"test":"disk.model-load","metric":"cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s","value":6.973,"unit":"s","better":"lower","params":"","time":1796146483}
+{"test":"disk.model-load","metric":"cold read GB/s","value":2.85,"unit":"GB/s","better":"higher","params":"","time":1796146483}
+{"test":"disk.model-load","metric":"cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s","value":6.972,"unit":"s","better":"lower","params":"","time":1796146492}
+{"test":"disk.model-load","metric":"cold read GB/s","value":2.85,"unit":"GB/s","better":"higher","params":"","time":1796146492}
+{"test":"ai.pytorch-cpu","metric":"matmul 4096 fp32 GFLOPS (cpu)","value":1297.51,"unit":"GFLOPS","better":"higher","params":"","time":1796146559}
+{"test":"ai.pytorch-cpu","metric":"matmul 1024 bf16 GFLOPS (cpu)","value":1.27,"unit":"GFLOPS","better":"higher","params":"","time":1796146578}
+{"test":"ai.pytorch-cpu","metric":"resnet50 inference bs32 fp32 img/s (cpu)","value":40.61,"unit":"img/s","better":"higher","params":"","time":1796146587}
+{"test":"ai.pytorch-cpu","metric":"resnet50 training bs32 fp32 img/s (cpu)","value":16.18,"unit":"img/s","better":"higher","params":"","time":1796146601}
+{"test":"ai.pytorch-cpu","metric":"bert-base-size encoder bs32 seq128 fp32 seq/s (cpu)","value":48.01,"unit":"seq/s","better":"higher","params":"","time":1796146609}

@@ -1,0 +1,27 @@
+### 2026-12-01T17:26:21+00:00 gpu.vkpeak
+device       = AMD Radeon VII (RADV VEGA20)
+driver       = radv / Mesa 25.2.8-0ubuntu0.24.04.5
+
+fp32-scalar  = 12940.07 GFLOPS
+fp32-vec4    = 10899.88 GFLOPS
+fp16-scalar  = 6075.44 GFLOPS
+fp16-vec4    = 21600.56 GFLOPS
+fp16-matrix  = 0.00 GFLOPS
+fp64-scalar  = 3189.70 GFLOPS
+fp64-vec4    = 3183.24 GFLOPS
+int32-scalar = 3753.91 GIOPS
+int32-vec4   = 3480.70 GIOPS
+int16-scalar = 5627.78 GIOPS
+int16-vec4   = 18666.28 GIOPS
+int64-scalar = 1149.13 GIOPS
+int64-vec4   = 971.80 GIOPS
+int8-dotprod = 42645.65 GIOPS
+int8-matrix  = 0.00 GIOPS
+bf16-dotprod = 0.00 GFLOPS
+bf16-matrix  = 0.00 GFLOPS
+fp8-matrix   = 0.00 GFLOPS
+bf8-matrix   = 0.00 GFLOPS
+copy-h2h     = 22.42 GBPS
+copy-h2d     = 22.39 GBPS
+copy-d2h     = 4.46 GBPS
+copy-d2d     = 386.60 GBPS

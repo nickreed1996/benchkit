@@ -1,0 +1,19 @@
+Node                  Generic               SN                   Model                                    Namespace  Usage                      Format           FW Rev  
+--------------------- --------------------- -------------------- ---------------------------------------- ---------- -------------------------- ---------------- --------
+/dev/nvme0n1          /dev/ng0n1            S6WSNS0W416357Y      Samsung SSD 980 PRO with Heatsink 1TB    0x1        154.75  GB /   1.00  TB    512   B +  0 B   5B2QGXA7
+/dev/nvme1n1          /dev/ng1n1            S6WSNS0W405126W      Samsung SSD 980 PRO with Heatsink 1TB    0x1         21.60  GB /   1.00  TB    512   B +  0 B   5B2QGXA7
+
+NAME        MODEL                                   SIZE FSTYPE MOUNTPOINT
+nvme0n1     Samsung SSD 980 PRO with Heatsink 1TB 931.5G        
+├─nvme0n1p1                                         488M vfat   /boot/efi
+├─nvme0n1p2                                        93.1G ext4   /
+└─nvme0n1p3                                       837.9G ext4   /srv/models
+nvme1n1     Samsung SSD 980 PRO with Heatsink 1TB 931.5G        
+└─nvme1n1p1                                       931.5G ext4   /srv/kv-cache
+
+Filesystem      Size  Used Avail Use% Mounted on
+efivarfs        128K   31K   93K  26% /sys/firmware/efi/efivars
+/dev/nvme0n1p2   92G   22G   65G  26% /
+/dev/nvme0n1p3  824G  114G  669G  15% /srv/models
+/dev/nvme0n1p1  488M  6.2M  481M   2% /boot/efi
+/dev/nvme1n1p1  916G  4.6G  865G   1% /srv/kv-cache

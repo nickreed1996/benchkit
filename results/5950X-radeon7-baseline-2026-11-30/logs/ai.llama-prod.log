@@ -1,0 +1,32 @@
+### 2026-12-01T05:41:12+00:00 ai.llama-prod
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon VII (RADV VEGA20) (radv) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+radv/amdgpu: The CS has been cancelled because the context is lost. This context is innocent.
+ggml_vulkan: device lost on Vulkan0
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-base.so.0(+0x1671b)[0x7fca2274571b]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-base.so.0(+0x16b9c)[0x7fca22745b9c]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-base.so.0(+0x2bb3f)[0x7fca2275ab3f]
+/lib/x86_64-linux-gnu/libstdc++.so.6(+0xbb0da)[0x7fca228bb0da]
+/lib/x86_64-linux-gnu/libstdc++.so.6(_ZSt10unexpectedv+0x0)[0x7fca228a5a55]
+/lib/x86_64-linux-gnu/libstdc++.so.6(+0xa5a6f)[0x7fca228a5a6f]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-vulkan.so.0(+0x280de)[0x7fca1f0280de]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-vulkan.so.0(+0x7c97f)[0x7fca1f07c97f]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-vulkan.so.0(+0x7da3c)[0x7fca1f07da3c]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-vulkan.so.0(+0x1134c8)[0x7fca1f1134c8]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-vulkan.so.0(+0x1136a7)[0x7fca1f1136a7]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama.so.0(_ZN13llama_context18sched_copy_expertsEP12ggml_backendPK11ggml_tensorPS2_P11ggml_cgraphPv+0x114)[0x7fca21a44f24]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-base.so.0(+0x35416)[0x7fca22764416]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libggml-base.so.0(ggml_backend_sched_graph_compute_async+0x384)[0x7fca227647c4]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama.so.0(_ZN13llama_context13graph_computeEP11ggml_cgraphb+0xdb)[0x7fca21a40f3b]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama.so.0(_ZN13llama_context14process_ubatchERK12llama_ubatch14llm_graph_typeP22llama_memory_context_iR11ggml_status+0x136)[0x7fca21a44bc6]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama.so.0(_ZN13llama_context6decodeERK15llama_batch_ext+0x5b6)[0x7fca21a4e0b6]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama-bench-impl.so(+0x1d473)[0x7fca22b65473]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/libllama-bench-impl.so(_Z11llama_benchiPPc+0x10af)[0x7fca22b74aef]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca)[0x7fca2242a1ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b)[0x7fca2242a28b]
+/home/ubuntu/benchkit/build/llama.cpp/build/bin/llama-bench(+0x12a5)[0x58c3dcb162a5]
+terminate called after throwing an instance of 'vk::DeviceLostError'
+  what():  vk::Queue::submit: ErrorDeviceLost
+### 2026-12-01T16:55:57+00:00 ai.llama-prod
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon VII (RADV VEGA20) (radv) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none

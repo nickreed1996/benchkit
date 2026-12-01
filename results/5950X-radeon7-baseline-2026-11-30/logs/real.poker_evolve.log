@@ -1,0 +1,145 @@
+### 2026-12-01T05:25:29+00:00 real.poker_evolve
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (99 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (51 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (28 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (15 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (9 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476
+generation 0
+  gen-0: 100 of 2000 tournaments
+  gen-0: 200 of 2000 tournaments
+  gen-0: 300 of 2000 tournaments
+  gen-0: 400 of 2000 tournaments
+  gen-0: 500 of 2000 tournaments
+  gen-0: 600 of 2000 tournaments
+  gen-0: 700 of 2000 tournaments
+  gen-0: 800 of 2000 tournaments
+  gen-0: 900 of 2000 tournaments
+  gen-0: 1000 of 2000 tournaments
+  gen-0: 1100 of 2000 tournaments
+  gen-0: 1200 of 2000 tournaments
+  gen-0: 1300 of 2000 tournaments
+  gen-0: 1400 of 2000 tournaments
+  gen-0: 1500 of 2000 tournaments
+  gen-0: 1600 of 2000 tournaments
+  gen-0: 1700 of 2000 tournaments
+  gen-0: 1800 of 2000 tournaments
+  gen-0: 1900 of 2000 tournaments
+  gen-0: 2000 of 2000 tournaments
+  1031 of 2000 bots beat chance on their average finish; best score 0.647; 250 parents kept, 1750 children (8 s)
+  population             2000 bots:  open_early 0.513  open_late 0.497  threebet_value 0.516  push_bb 0.508  cbet_dry 0.507  pure_bluff 0.497  value_threshold 0.500  exploit 0.490
+  parents of the next     250 bots:  open_early 0.380  open_late 0.412  threebet_value 0.470  push_bb 0.572  cbet_dry 0.499  pure_bluff 0.396  value_threshold 0.531  exploit 0.476

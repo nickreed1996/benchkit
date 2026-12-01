@@ -1,0 +1,15 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+Python 3.12.3
+mesa: 25.2.8-0ubuntu0.24.04.5
+ffmpeg: ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+7zip: 7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+sysbench: sysbench 1.0.20
+fio: fio-3.36
+openssl: OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+llama.cpp: b11868 78a8ae14be559b45f5f13ddee82c188b683d5d8d
+whisper.cpp: v1.9.6 96ec4d9823e9d0211944172da35f9f29134af990
+sd.cpp: master-1163-0915ceb 0915ceba368f3413fd964639d7a23843795b59a9
+vkpeak: 20260527 f108eb11d467eb3d5cdd472f8e080818a117a752
+torch: 2.9.1+cpu
+blender: Blender 4.2.5 LTS

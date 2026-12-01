@@ -1,0 +1,346 @@
+### 2026-12-01T05:22:20+00:00 real.blender-classroom
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.001'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.002'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.003'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.004'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.005'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.006'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.007'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.008'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.009'
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:489 main_namemap_validate_and_fix: ID name 'LIlib' (from library '<None>') is found more than once
+WARN (bke.main_namemap): source/blender/blenkernel/intern/main_namemap.cc:508 main_namemap_validate_and_fix: 	ID has been renamed to 'LIlib.010'
+Blender 4.2.5 LTS (hash 27be13ad2d5a built 2024-12-17 01:31:17)
+Read blend: "/home/ubuntu/benchkit/build/scenes/classroom/classroom.blend"
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/lamps/lamps.blend', '//assets/lamps/lamps.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/chairs/chairs.blend', '//assets/chairs/chairs.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/coatStand/coatStand.blend', '//assets/coatStand/coatStand.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/desks/desks.blend', '//assets/desks/desks.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/dustBin/dustBin.blend', '//assets/dustBin/dustBin.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/radiator/radiator.blend', '//assets/radiator/radiator.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/suitcase/suitcase.blend', '//assets/suitcase/suitcase.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/wallClock/wallClock.blend', '//assets/wallClock/wallClock.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/wastes/wastes.blend', '//assets/wastes/wastes.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/books/books.blend', '//assets/books/books.blend', parent '<direct>'
+Info: Read library: '/home/ubuntu/benchkit/build/scenes/classroom/assets/officeSupplies/officeSupplies.blend', '//assets/officeSupplies/officeSupplies.blend', parent '<direct>'
+Warning: region type 4 missing in space type "Info" (id: 7) - removing region
+Fra:1 Mem:111.40M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | zapBook
+Fra:1 Mem:111.65M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | pages
+Fra:1 Mem:111.73M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box013
+Fra:1 Mem:111.76M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane007.003
+Fra:1 Mem:111.84M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box013.001
+Fra:1 Mem:111.88M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane007.004
+Fra:1 Mem:111.95M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | door_window
+Fra:1 Mem:111.95M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.026
+Fra:1 Mem:112.07M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line291.005
+Fra:1 Mem:112.32M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | boiteLarge
+Fra:1 Mem:113.75M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder025.003
+Fra:1 Mem:113.76M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wallSwitch
+Fra:1 Mem:113.84M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder025.002
+Fra:1 Mem:113.93M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder025.000
+Fra:1 Mem:113.95M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder025.001
+Fra:1 Mem:113.93M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder04.002
+Fra:1 Mem:113.96M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder04.003
+Fra:1 Mem:113.99M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder04.004
+Fra:1 Mem:114.02M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder04.005
+Fra:1 Mem:114.15M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Sphere03.001
+Fra:1 Mem:114.87M (Peak 118.11M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | crayonPapier
+Fra:1 Mem:115.26M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | whiteChalk
+Fra:1 Mem:115.26M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | corkboard.001
+Fra:1 Mem:115.27M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.002
+Fra:1 Mem:115.28M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.003
+Fra:1 Mem:115.29M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.004
+Fra:1 Mem:115.30M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.005
+Fra:1 Mem:115.32M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.007
+Fra:1 Mem:115.33M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing
+Fra:1 Mem:115.35M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | post-it
+Fra:1 Mem:115.38M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | verticalPipe
+Fra:1 Mem:115.42M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Circle.004
+Fra:1 Mem:116.48M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.025
+Fra:1 Mem:116.59M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.026
+Fra:1 Mem:116.76M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.027
+Fra:1 Mem:117.19M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.028
+Fra:1 Mem:117.49M (Peak 118.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | coat 1
+Fra:1 Mem:119.19M (Peak 119.19M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferBo1
+Fra:1 Mem:120.34M (Peak 120.34M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferBox
+Fra:1 Mem:122.75M (Peak 122.75M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferCy1
+Fra:1 Mem:122.77M (Peak 122.77M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.029
+Fra:1 Mem:122.80M (Peak 122.80M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.030
+Fra:1 Mem:122.82M (Peak 122.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.031
+Fra:1 Mem:122.92M (Peak 122.92M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kofr03_kof.001
+Fra:1 Mem:123.05M (Peak 123.05M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | KOFR_TEXT
+Fra:1 Mem:124.58M (Peak 124.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kolesa01_k
+Fra:1 Mem:124.58M (Peak 124.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kolesa01_k.001
+Fra:1 Mem:124.66M (Peak 124.66M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kolesa01_k.002
+Fra:1 Mem:124.66M (Peak 124.66M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kolesa01_k.004
+Fra:1 Mem:124.66M (Peak 124.66M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | kolesa01_k.006
+Fra:1 Mem:124.66M (Peak 124.66M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line13
+Fra:1 Mem:124.67M (Peak 124.67M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line14
+Fra:1 Mem:124.68M (Peak 124.68M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line15
+Fra:1 Mem:124.69M (Peak 124.69M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line16.001
+Fra:1 Mem:124.70M (Peak 124.70M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line18
+Fra:1 Mem:124.75M (Peak 124.75M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Loft01
+Fra:1 Mem:124.89M (Peak 124.89M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Loft02
+Fra:1 Mem:125.01M (Peak 125.01M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.011
+Fra:1 Mem:129.19M (Peak 129.19M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.012
+Fra:1 Mem:130.96M (Peak 131.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.013
+Fra:1 Mem:130.96M (Peak 131.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.014
+Fra:1 Mem:131.02M (Peak 131.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.017
+Fra:1 Mem:131.07M (Peak 131.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder
+Fra:1 Mem:131.15M (Peak 131.15M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.056
+Fra:1 Mem:131.47M (Peak 131.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.057
+Fra:1 Mem:131.82M (Peak 131.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Paper
+Fra:1 Mem:133.86M (Peak 133.86M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | clock_wood
+Fra:1 Mem:138.30M (Peak 138.30M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | background
+Fra:1 Mem:138.32M (Peak 138.32M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Axe
+Fra:1 Mem:138.35M (Peak 138.35M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | glass
+Fra:1 Mem:138.57M (Peak 138.57M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | bigHand
+Fra:1 Mem:138.61M (Peak 138.61M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | smallHand
+Fra:1 Mem:138.65M (Peak 138.65M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | number
+Fra:1 Mem:139.10M (Peak 139.68M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | woodBaseboard
+Fra:1 Mem:139.10M (Peak 139.68M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | plank
+Fra:1 Mem:139.11M (Peak 139.68M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | alphabet
+Fra:1 Mem:139.12M (Peak 139.68M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferBox01
+Fra:1 Mem:139.78M (Peak 139.78M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferBox01.001
+Fra:1 Mem:139.84M (Peak 139.84M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line03
+Fra:1 Mem:140.14M (Peak 140.14M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line04
+Fra:1 Mem:140.47M (Peak 140.47M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferBox065.001
+Fra:1 Mem:140.53M (Peak 140.53M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wall.001
+Fra:1 Mem:140.54M (Peak 140.54M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | focus
+Fra:1 Mem:149.44M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box25.001
+Fra:1 Mem:149.44M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.025
+Fra:1 Mem:149.45M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | pipe
+Fra:1 Mem:149.54M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | woodWindow.002
+Fra:1 Mem:149.82M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | woodWindow.005
+Fra:1 Mem:149.88M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | woodWindow.006
+Fra:1 Mem:149.90M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | pipe.001
+Fra:1 Mem:150.31M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wall.007
+Fra:1 Mem:150.54M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ceiling_pipeHang
+Fra:1 Mem:148.09M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ceilingAirVent.005
+Fra:1 Mem:148.08M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | worldMap
+Fra:1 Mem:148.48M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | sol
+Fra:1 Mem:148.54M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wall.012
+Fra:1 Mem:148.70M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wall.009
+Fra:1 Mem:148.67M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | wall.010
+Fra:1 Mem:148.70M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | corkboard
+Fra:1 Mem:148.91M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.010
+Fra:1 Mem:148.92M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.011
+Fra:1 Mem:148.96M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.017
+Fra:1 Mem:148.85M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.012
+Fra:1 Mem:149.03M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.013
+Fra:1 Mem:149.21M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.014
+Fra:1 Mem:149.32M (Peak 150.92M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.015
+Fra:1 Mem:149.49M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | drawing.016
+Fra:1 Mem:149.72M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | whitePages
+Fra:1 Mem:149.63M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | paperClip.001
+Fra:1 Mem:149.79M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | paperClip.002
+Fra:1 Mem:149.95M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | thumbtack.001
+Fra:1 Mem:150.11M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | thumbtack.002
+Fra:1 Mem:150.42M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | thumbtack.003
+Fra:1 Mem:150.64M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ceiling
+Fra:1 Mem:150.72M (Peak 150.92M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferCyl006.008
+Fra:1 Mem:151.08M (Peak 151.08M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferCyl006.009
+Fra:1 Mem:151.05M (Peak 151.08M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferCyl006.010
+Fra:1 Mem:151.38M (Peak 151.38M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | ChamferCyl006.011
+Fra:1 Mem:151.69M (Peak 151.68M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line263.002
+Fra:1 Mem:152.36M (Peak 152.36M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line264.002
+Fra:1 Mem:152.47M (Peak 152.47M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line265.002
+Fra:1 Mem:152.42M (Peak 152.47M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.016
+Fra:1 Mem:154.43M (Peak 154.43M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.018
+Fra:1 Mem:154.65M (Peak 154.65M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Rectangl16.002
+Fra:1 Mem:154.85M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box280.002
+Fra:1 Mem:151.39M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box295.002
+Fra:1 Mem:151.39M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box296.002
+Fra:1 Mem:151.39M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box297.002
+Fra:1 Mem:151.61M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box298.002
+Fra:1 Mem:151.62M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Box299.002
+Fra:1 Mem:151.62M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.024
+Fra:1 Mem:151.64M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.033
+Fra:1 Mem:151.66M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder813.000
+Fra:1 Mem:151.77M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder813.001
+Fra:1 Mem:152.05M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder813.003
+Fra:1 Mem:152.37M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line121.002
+Fra:1 Mem:152.39M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line122.002
+Fra:1 Mem:152.41M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line136.002
+Fra:1 Mem:152.43M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Line137.002
+Fra:1 Mem:152.46M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.003
+Fra:1 Mem:152.68M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Plane.004
+Fra:1 Mem:152.94M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Sphere123.003
+Fra:1 Mem:152.96M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.055
+Fra:1 Mem:152.96M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | venitianBlind.001
+Fra:1 Mem:152.96M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.019
+Fra:1 Mem:152.96M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.018
+Fra:1 Mem:152.97M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.054
+Fra:1 Mem:152.97M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.053
+Fra:1 Mem:152.97M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.052
+Fra:1 Mem:152.97M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.051
+Fra:1 Mem:152.97M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.050
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.049
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.048
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.047
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.046
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.045
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.044
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.043
+Fra:1 Mem:152.98M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.042
+Fra:1 Mem:152.99M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.041
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.040
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.039
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.038
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.037
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.036
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.035
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.034
+Fra:1 Mem:153.00M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.033
+Fra:1 Mem:153.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.032
+Fra:1 Mem:153.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.031
+Fra:1 Mem:153.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.030
+Fra:1 Mem:153.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.029
+Fra:1 Mem:153.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.028
+Fra:1 Mem:153.02M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.027
+Fra:1 Mem:153.02M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.026
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.025
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.024
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.023
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.022
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.021
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.020
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.019
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.018
+Fra:1 Mem:153.03M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.017
+Fra:1 Mem:153.04M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.016
+Fra:1 Mem:153.04M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.015
+Fra:1 Mem:153.04M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.014
+Fra:1 Mem:153.04M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.007
+Fra:1 Mem:153.05M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.013
+Fra:1 Mem:153.05M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.012
+Fra:1 Mem:153.05M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.011
+Fra:1 Mem:153.05M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.010
+Fra:1 Mem:153.06M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.009
+Fra:1 Mem:153.06M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.008
+Fra:1 Mem:153.06M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.020
+Fra:1 Mem:153.06M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.014
+Fra:1 Mem:153.08M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.002
+Fra:1 Mem:153.20M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.006
+Fra:1 Mem:153.67M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.002
+Fra:1 Mem:153.77M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.000
+Fra:1 Mem:153.86M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.001
+Fra:1 Mem:153.89M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.003
+Fra:1 Mem:153.96M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.004
+Fra:1 Mem:153.99M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder.005
+Fra:1 Mem:154.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cube.021
+Fra:1 Mem:154.01M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | windows
+Fra:1 Mem:154.09M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Circle.003
+Fra:1 Mem:154.19M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Circle.002
+Fra:1 Mem:154.21M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | BezierCurve.001
+Fra:1 Mem:154.23M (Peak 154.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Circle.006
+Fra:1 Mem:155.14M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder932.000
+Fra:1 Mem:155.15M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder935.000
+Fra:1 Mem:155.15M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder938.000
+Fra:1 Mem:155.19M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder939.000
+Fra:1 Mem:155.19M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Synchronizing object | Cylinder941.000
+Fra:1 Mem:155.23M (Peak 155.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Initializing
+Fra:1 Mem:132.66M (Peak 155.24M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | _mainScene, interior | Updating Images | Loading checker
+Fra:1 Mem:123.67M (Peak 180.67M) | Time:00:00.13 | Mem:16.00M, Peak:16.00M | _mainScene, interior | Waiting for render to start
+Fra:1 Mem:123.67M (Peak 180.67M) | Time:00:00.13 | Mem:16.00M, Peak:16.00M | _mainScene, interior | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:123.67M (Peak 180.67M) | Time:00:00.13 | Mem:16.00M, Peak:16.00M | _mainScene, interior | Updating Scene
+Fra:1 Mem:123.67M (Peak 180.67M) | Time:00:00.13 | Mem:16.00M, Peak:16.00M | _mainScene, interior | Updating Shaders
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Procedurals
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Background
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Camera
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Meshes Flags
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Objects
+Fra:1 Mem:124.05M (Peak 180.67M) | Time:00:00.15 | Mem:16.28M, Peak:16.28M | _mainScene, interior | Updating Objects | Copying Transformations to device
+Fra:1 Mem:124.25M (Peak 180.67M) | Time:00:00.15 | Mem:16.48M, Peak:16.48M | _mainScene, interior | Updating Objects | Applying Static Transformations
+Fra:1 Mem:124.25M (Peak 180.67M) | Time:00:00.15 | Mem:16.48M, Peak:16.48M | _mainScene, interior | Updating Particle Systems
+Fra:1 Mem:124.25M (Peak 180.67M) | Time:00:00.15 | Mem:16.48M, Peak:16.48M | _mainScene, interior | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:124.25M (Peak 180.67M) | Time:00:00.15 | Mem:16.48M, Peak:16.48M | _mainScene, interior | Updating Meshes
+Fra:1 Mem:131.83M (Peak 180.67M) | Time:00:00.16 | Mem:16.48M, Peak:16.48M | _mainScene, interior | Updating Mesh | Computing attributes
+Fra:1 Mem:142.25M (Peak 180.67M) | Time:00:00.16 | Mem:16.49M, Peak:16.49M | _mainScene, interior | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Cylinder941.000 59/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Box318 1/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Cylinder.005 8/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Line18_Lin 11/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Mesh.715 12/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:26.82M, Peak:26.82M | _mainScene, interior | Updating Geometry BVH Box18.002 15/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.36M, Peak:27.36M | _mainScene, interior | Updating Geometry BVH ChamferBox065.001 16/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.37M, Peak:27.37M | _mainScene, interior | Updating Geometry BVH Line06 18/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.37M, Peak:27.37M | _mainScene, interior | Updating Geometry BVH prise 19/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.40M, Peak:27.40M | _mainScene, interior | Updating Geometry BVH prise 19/59 | Building BVH 0%
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.41M, Peak:27.41M | _mainScene, interior | Updating Geometry BVH ChamferCyl006.008 20/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.41M, Peak:27.41M | _mainScene, interior | Updating Geometry BVH Line265.002 26/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.41M, Peak:27.41M | _mainScene, interior | Updating Geometry BVH Plane.018 28/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.41M, Peak:27.41M | _mainScene, interior | Updating Geometry BVH Rectangl16.002 29/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.47M, Peak:27.47M | _mainScene, interior | Updating Geometry BVH Box280.002 30/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.70M, Peak:27.71M | _mainScene, interior | Updating Geometry BVH Cylinder939.000 58/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.71M, Peak:27.71M | _mainScene, interior | Updating Geometry BVH Box295.002 31/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.74M, Peak:27.75M | _mainScene, interior | Updating Geometry BVH Box297.002 33/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.75M, Peak:27.75M | _mainScene, interior | Updating Geometry BVH Box298.002 34/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.89M, Peak:27.89M | _mainScene, interior | Updating Geometry BVH Box299.002 35/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.92M, Peak:27.92M | _mainScene, interior | Updating Geometry BVH Cube.003 36/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:27.94M, Peak:27.95M | _mainScene, interior | Updating Geometry BVH Cube.024 37/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.06M, Peak:28.07M | _mainScene, interior | Updating Geometry BVH Mesh.001 38/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.07M, Peak:28.07M | _mainScene, interior | Updating Geometry BVH Mesh.003 39/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.14M, Peak:28.14M | _mainScene, interior | Updating Geometry BVH Line121.002 41/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.17M, Peak:28.17M | _mainScene, interior | Updating Geometry BVH Line122.002 42/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.20M, Peak:28.20M | _mainScene, interior | Updating Geometry BVH Line136.002 43/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.20M, Peak:28.20M | _mainScene, interior | Updating Geometry BVH Line137.002 44/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.22M, Peak:28.22M | _mainScene, interior | Updating Geometry BVH Plane.004 45/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.37M, Peak:28.37M | _mainScene, interior | Updating Geometry BVH Cylinder938.000 57/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.46M, Peak:28.46M | _mainScene, interior | Updating Geometry BVH Plane.005 46/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:28.78M, Peak:28.80M | _mainScene, interior | Updating Geometry BVH Plane.002 48/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:29.02M, Peak:29.04M | _mainScene, interior | Updating Geometry BVH Cube.001 50/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:29.08M, Peak:29.08M | _mainScene, interior | Updating Geometry BVH Cylinder936.000 56/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:29.98M, Peak:29.98M | _mainScene, interior | Updating Geometry BVH Circle 52/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:29.99M, Peak:30.00M | _mainScene, interior | Updating Geometry BVH Circle.010 54/59 | Building BVH
+Fra:1 Mem:142.18M (Peak 180.67M) | Time:00:00.16 | Mem:32.61M, Peak:33.63M | _mainScene, interior | Updating Scene BVH | Building
+Fra:1 Mem:142.19M (Peak 180.67M) | Time:00:00.16 | Mem:32.61M, Peak:33.63M | _mainScene, interior | Updating Scene BVH | Building BVH
+Fra:1 Mem:142.19M (Peak 180.67M) | Time:00:00.19 | Mem:58.79M, Peak:71.24M | _mainScene, interior | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:142.19M (Peak 180.67M) | Time:00:00.19 | Mem:58.79M, Peak:71.24M | _mainScene, interior | Updating Mesh | Computing normals
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:58.79M, Peak:71.24M | _mainScene, interior | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.16M, Peak:77.16M | _mainScene, interior | Updating Objects Flags
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Primitive Offsets
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading pencil_colorMask.png
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading base_bluredMetal.png
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading base_paper_01.png
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading base_wallPaint.jpg
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading europeMap.png
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading ceilingAirVent_AO.png
+Fra:1 Mem:160.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading base_woodFloor.jpg
+Fra:1 Mem:162.56M (Peak 180.67M) | Time:00:00.19 | Mem:77.17M, Peak:77.17M | _mainScene, interior | Updating Images | Loading pencil_color.png
+Fra:1 Mem:347.51M (Peak 347.51M) | Time:00:00.22 | Mem:78.54M, Peak:78.54M | _mainScene, interior | Updating Images | Loading ceiling_AO.png
+Fra:1 Mem:363.51M (Peak 363.51M) | Time:00:00.22 | Mem:79.54M, Peak:79.54M | _mainScene, interior | Updating Images | Loading base_brightWood.png
+Fra:1 Mem:364.51M (Peak 364.51M) | Time:00:00.22 | Mem:80.54M, Peak:80.54M | _mainScene, interior | Updating Images | Loading crinkledPaper.png
+Fra:1 Mem:368.51M (Peak 368.51M) | Time:00:00.23 | Mem:82.41M, Peak:82.41M | _mainScene, interior | Updating Images | Loading pencil_glossyMask.png
+Fra:1 Mem:370.51M (Peak 370.51M) | Time:00:00.30 | Mem:287.13M, Peak:287.13M | _mainScene, interior | Updating Camera Volume
+Fra:1 Mem:370.51M (Peak 370.51M) | Time:00:00.30 | Mem:287.13M, Peak:287.13M | _mainScene, interior | Updating Lookup Tables
+Fra:1 Mem:370.51M (Peak 370.51M) | Time:00:00.30 | Mem:287.21M, Peak:287.21M | _mainScene, interior | Updating Lights
+Fra:1 Mem:370.51M (Peak 370.51M) | Time:00:00.30 | Mem:287.21M, Peak:287.21M | _mainScene, interior | Updating Lights | Computing distribution
+Fra:1 Mem:371.75M (Peak 371.75M) | Time:00:00.30 | Mem:288.44M, Peak:288.44M | _mainScene, interior | Updating Integrator
+Fra:1 Mem:373.75M (Peak 373.75M) | Time:00:00.30 | Mem:290.44M, Peak:290.44M | _mainScene, interior | Updating Film
+Fra:1 Mem:373.75M (Peak 373.75M) | Time:00:00.30 | Mem:290.36M, Peak:290.44M | _mainScene, interior | Updating Lookup Tables
+Fra:1 Mem:373.75M (Peak 373.75M) | Time:00:00.30 | Mem:290.45M, Peak:290.45M | _mainScene, interior | Updating Baking
+Fra:1 Mem:373.75M (Peak 373.75M) | Time:00:00.30 | Mem:290.45M, Peak:290.45M | _mainScene, interior | Updating Device | Writing constant memory
+Fra:1 Mem:373.76M (Peak 373.76M) | Time:00:00.30 | Mem:290.45M, Peak:290.45M | _mainScene, interior | Sample 0/300
+Fra:1 Mem:706.10M (Peak 706.10M) | Time:00:00.95 | Remaining:03:13.00 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 1/300
+Fra:1 Mem:706.10M (Peak 706.10M) | Time:00:39.18 | Remaining:02:20.55 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 65/300
+Fra:1 Mem:706.10M (Peak 706.10M) | Time:01:17.57 | Remaining:01:42.42 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 129/300
+Fra:1 Mem:706.10M (Peak 706.10M) | Time:01:56.01 | Remaining:01:04.15 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 193/300
+Fra:1 Mem:706.10M (Peak 706.10M) | Time:02:34.57 | Remaining:00:25.81 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 257/300
+Fra:1 Mem:1038.35M (Peak 1402.24M) | Time:03:00.62 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Sample 300/300
+Fra:1 Mem:1038.35M (Peak 1402.24M) | Time:03:00.62 | Mem:622.68M, Peak:622.68M | _mainScene, interior | Finished
+Saved: '/home/ubuntu/benchkit/results/5950X-radeon7-baseline-2026-11-30/raw/blender-classroom-0001.png'
+Time: 03:00.98 (Saving: 00:00.35)
+
+
+Blender quit

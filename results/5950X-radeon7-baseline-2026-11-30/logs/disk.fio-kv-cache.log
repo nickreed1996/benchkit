@@ -1,0 +1,14 @@
+### 2026-12-01T17:30:16+00:00 disk.fio-kv-cache
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+fio: pid=0, err=13/file:filesetup.c:150, func=unlink, error=Permission denied
+### 2026-12-01T17:32:07+00:00 disk.fio-kv-cache

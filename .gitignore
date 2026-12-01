@@ -1,0 +1,4 @@
+build/
+downloads/
+__pycache__/
+*.bak

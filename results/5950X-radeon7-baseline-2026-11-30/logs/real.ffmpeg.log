@@ -1,0 +1,433 @@
+### 2026-12-01T05:20:44+00:00 real.ffmpeg
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+[libx264 @ 0x5da575577e80] using SAR=1/1
+[libx264 @ 0x5da575577e80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0x5da575577e80] profile High, level 4.0, 4:2:0, 8-bit
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=   87 fps=0.0 q=29.0 size=N/A time=00:00:02.90 bitrate=N/A speed=5.31x    frame=  196 fps=186 q=29.0 size=N/A time=00:00:06.53 bitrate=N/A speed=6.19x    frame=  299 fps=192 q=29.0 size=N/A time=00:00:09.96 bitrate=N/A speed= 6.4x    frame=  418 fps=203 q=29.0 size=N/A time=00:00:13.93 bitrate=N/A speed=6.77x    frame=  521 fps=204 q=29.0 size=N/A time=00:00:17.36 bitrate=N/A speed=6.78x    frame=  670 fps=218 q=29.0 size=N/A time=00:00:22.33 bitrate=N/A speed=7.27x    frame=  807 fps=225 q=29.0 size=N/A time=00:00:26.90 bitrate=N/A speed= 7.5x    frame=  915 fps=224 q=29.0 size=N/A time=00:00:30.50 bitrate=N/A speed=7.46x    frame= 1019 fps=222 q=29.0 size=N/A time=00:00:33.96 bitrate=N/A speed= 7.4x    frame= 1116 fps=219 q=29.0 size=N/A time=00:00:37.20 bitrate=N/A speed=7.31x    frame= 1222 fps=219 q=29.0 size=N/A time=00:00:40.73 bitrate=N/A speed=7.28x    frame= 1348 fps=221 q=29.0 size=N/A time=00:00:44.93 bitrate=N/A speed=7.37x    frame= 1459 fps=221 q=29.0 size=N/A time=00:00:48.63 bitrate=N/A speed=7.37x    frame= 1573 fps=221 q=29.0 size=N/A time=00:00:52.43 bitrate=N/A speed=7.38x    frame= 1705 fps=224 q=29.0 size=N/A time=00:00:56.83 bitrate=N/A speed=7.47x    [out#0/null @ 0x5da57540e140] video:24477kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame= 1800 fps=226 q=-1.0 Lsize=N/A time=00:00:59.96 bitrate=N/A speed=7.54x    
+[libx264 @ 0x5da575577e80] frame I:11    Avg QP:16.70  size:295341
+[libx264 @ 0x5da575577e80] frame P:490   Avg QP:21.27  size: 34244
+[libx264 @ 0x5da575577e80] frame B:1299  Avg QP:26.31  size:  3877
+[libx264 @ 0x5da575577e80] consecutive B-frames:  2.1%  3.2%  5.3% 89.3%
+[libx264 @ 0x5da575577e80] mb I  I16..4: 25.0% 55.3% 19.7%
+[libx264 @ 0x5da575577e80] mb P  I16..4:  1.6%  4.1%  0.4%  P16..4: 32.6% 11.6%  8.6%  0.0%  0.0%    skip:41.2%
+[libx264 @ 0x5da575577e80] mb B  I16..4:  0.3%  0.2%  0.0%  B16..8: 32.0%  1.0%  0.2%  direct: 1.0%  skip:65.2%  L0:47.7% L1:49.2% BI: 3.1%
+[libx264 @ 0x5da575577e80] 8x8 transform intra:60.7% inter:69.1%
+[libx264 @ 0x5da575577e80] coded y,uvDC,uvAC intra: 33.7% 44.4% 21.4% inter: 6.3% 8.0% 1.8%
+[libx264 @ 0x5da575577e80] i16 v,h,dc,p: 57% 18%  6% 19%
+[libx264 @ 0x5da575577e80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 13% 29%  4%  5%  6%  5%  6%  5%
+[libx264 @ 0x5da575577e80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 13% 11%  7% 11% 10%  9%  9%  8%
+[libx264 @ 0x5da575577e80] i8c dc,h,v,p: 62% 17% 15%  6%
+[libx264 @ 0x5da575577e80] Weighted P-Frames: Y:3.1% UV:3.1%
+[libx264 @ 0x5da575577e80] ref P L0: 59.2% 18.8% 14.6%  7.5%  0.0%
+[libx264 @ 0x5da575577e80] ref B L0: 87.4%  9.5%  3.1%
+[libx264 @ 0x5da575577e80] ref B L1: 93.3%  6.7%
+[libx264 @ 0x5da575577e80] kb/s:3341.96
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+[libx264 @ 0x653afa000e80] using SAR=1/1
+[libx264 @ 0x653afa000e80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0x653afa000e80] profile High, level 4.0, 4:2:0, 8-bit
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=  101 fps=0.0 q=29.0 size=N/A time=00:00:03.36 bitrate=N/A speed= 6.2x    frame=  212 fps=201 q=29.0 size=N/A time=00:00:07.06 bitrate=N/A speed=6.69x    frame=  315 fps=201 q=29.0 size=N/A time=00:00:10.50 bitrate=N/A speed= 6.7x    frame=  435 fps=210 q=29.0 size=N/A time=00:00:14.50 bitrate=N/A speed=6.99x    frame=  541 fps=209 q=29.0 size=N/A time=00:00:18.03 bitrate=N/A speed=6.96x    frame=  692 fps=224 q=29.0 size=N/A time=00:00:23.06 bitrate=N/A speed=7.46x    frame=  819 fps=227 q=29.0 size=N/A time=00:00:27.30 bitrate=N/A speed=7.58x    frame=  927 fps=225 q=29.0 size=N/A time=00:00:30.90 bitrate=N/A speed=7.51x    frame= 1031 fps=223 q=29.0 size=N/A time=00:00:34.36 bitrate=N/A speed=7.44x    frame= 1125 fps=219 q=29.0 size=N/A time=00:00:37.50 bitrate=N/A speed=7.31x    frame= 1232 fps=218 q=29.0 size=N/A time=00:00:41.06 bitrate=N/A speed=7.28x    frame= 1360 fps=222 q=29.0 size=N/A time=00:00:45.33 bitrate=N/A speed=7.38x    frame= 1462 fps=220 q=29.0 size=N/A time=00:00:48.73 bitrate=N/A speed=7.33x    frame= 1577 fps=220 q=29.0 size=N/A time=00:00:52.56 bitrate=N/A speed=7.35x    frame= 1709 fps=223 q=29.0 size=N/A time=00:00:56.96 bitrate=N/A speed=7.43x    [out#0/null @ 0x653af9e97140] video:24477kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame= 1800 fps=225 q=-1.0 Lsize=N/A time=00:00:59.96 bitrate=N/A speed=7.51x    
+[libx264 @ 0x653afa000e80] frame I:11    Avg QP:16.70  size:295341
+[libx264 @ 0x653afa000e80] frame P:490   Avg QP:21.27  size: 34244
+[libx264 @ 0x653afa000e80] frame B:1299  Avg QP:26.31  size:  3877
+[libx264 @ 0x653afa000e80] consecutive B-frames:  2.1%  3.2%  5.3% 89.3%
+[libx264 @ 0x653afa000e80] mb I  I16..4: 25.0% 55.3% 19.7%
+[libx264 @ 0x653afa000e80] mb P  I16..4:  1.6%  4.1%  0.4%  P16..4: 32.6% 11.6%  8.6%  0.0%  0.0%    skip:41.2%
+[libx264 @ 0x653afa000e80] mb B  I16..4:  0.3%  0.2%  0.0%  B16..8: 32.0%  1.0%  0.2%  direct: 1.0%  skip:65.2%  L0:47.7% L1:49.2% BI: 3.1%
+[libx264 @ 0x653afa000e80] 8x8 transform intra:60.7% inter:69.1%
+[libx264 @ 0x653afa000e80] coded y,uvDC,uvAC intra: 33.7% 44.4% 21.4% inter: 6.3% 8.0% 1.8%
+[libx264 @ 0x653afa000e80] i16 v,h,dc,p: 57% 18%  6% 19%
+[libx264 @ 0x653afa000e80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 13% 29%  4%  5%  6%  5%  6%  5%
+[libx264 @ 0x653afa000e80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 13% 11%  7% 11% 10%  9%  9%  8%
+[libx264 @ 0x653afa000e80] i8c dc,h,v,p: 62% 17% 15%  6%
+[libx264 @ 0x653afa000e80] Weighted P-Frames: Y:3.1% UV:3.1%
+[libx264 @ 0x653afa000e80] ref P L0: 59.2% 18.8% 14.6%  7.5%  0.0%
+[libx264 @ 0x653afa000e80] ref B L0: 87.4%  9.5%  3.1%
+[libx264 @ 0x653afa000e80] ref B L1: 93.3%  6.7%
+[libx264 @ 0x653afa000e80] kb/s:3341.96
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+x265 [info]: Main profile, Level-4 (Main tier)
+x265 [info]: Thread pool created using 32 threads
+x265 [info]: Slices                              : 1
+x265 [info]: frame threads / pool features       : 5 / wpp(17 rows)
+x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+x265 [info]: Keyframe min / max / scenecut / bias  : 25 / 250 / 40 / 5.00 
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+x265 [info]: Rate Control / qCompress            : CRF-28.0 / 0.60
+x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+x265 [info]: tools: b-intra strong-intra-smoothing lslices=6 deblock sao
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: hevc, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx265
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=   28 fps=0.0 q=34.9 size=N/A time=00:00:00.93 bitrate=N/A speed=1.65x    frame=  102 fps= 93 q=34.9 size=N/A time=00:00:03.40 bitrate=N/A speed=3.09x    frame=  148 fps= 92 q=36.0 size=N/A time=00:00:04.93 bitrate=N/A speed=3.08x    frame=  201 fps= 95 q=31.2 size=N/A time=00:00:06.70 bitrate=N/A speed=3.17x    frame=  246 fps= 94 q=32.1 size=N/A time=00:00:08.20 bitrate=N/A speed=3.12x    frame=  292 fps= 93 q=34.9 size=N/A time=00:00:09.73 bitrate=N/A speed=3.11x    frame=  340 fps= 93 q=34.9 size=N/A time=00:00:11.33 bitrate=N/A speed= 3.1x    frame=  379 fps= 90 q=29.2 size=N/A time=00:00:12.63 bitrate=N/A speed=3.01x    frame=  426 fps= 91 q=36.0 size=N/A time=00:00:14.20 bitrate=N/A speed=3.03x    frame=  475 fps= 91 q=35.0 size=N/A time=00:00:15.83 bitrate=N/A speed=3.04x    frame=  509 fps= 89 q=27.6 size=N/A time=00:00:16.93 bitrate=N/A speed=2.96x    frame=  554 fps= 89 q=36.0 size=N/A time=00:00:18.46 bitrate=N/A speed=2.97x    [out#0/null @ 0x5f4760ce4140] video:3982kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=  600 fps= 90 q=36.0 Lsize=N/A time=00:00:19.96 bitrate=N/A speed=2.98x    
+x265 [info]: frame I:      5, Avg QP:28.91  kb/s: 24663.84
+x265 [info]: frame P:    153, Avg QP:29.83  kb/s: 5074.07 
+x265 [info]: frame B:    442, Avg QP:35.43  kb/s: 172.00  
+x265 [info]: Weighted P-Frames: Y:6.5% UV:6.5%
+x265 [info]: consecutive B-frames: 5.1% 8.2% 13.3% 48.7% 24.7% 
+
+encoded 600 frames in 6.63s (90.44 fps), 1626.13 kb/s, Avg QP:33.95
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+x265 [info]: Main profile, Level-4 (Main tier)
+x265 [info]: Thread pool created using 32 threads
+x265 [info]: Slices                              : 1
+x265 [info]: frame threads / pool features       : 5 / wpp(17 rows)
+x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+x265 [info]: Keyframe min / max / scenecut / bias  : 25 / 250 / 40 / 5.00 
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+x265 [info]: Rate Control / qCompress            : CRF-28.0 / 0.60
+x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+x265 [info]: tools: b-intra strong-intra-smoothing lslices=6 deblock sao
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: hevc, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx265
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=   23 fps=0.0 q=34.9 size=N/A time=00:00:00.76 bitrate=N/A speed=1.41x    frame=   97 fps= 91 q=34.9 size=N/A time=00:00:03.23 bitrate=N/A speed=3.03x    frame=  141 fps= 90 q=32.6 size=N/A time=00:00:04.70 bitrate=N/A speed=2.98x    frame=  197 fps= 95 q=36.0 size=N/A time=00:00:06.56 bitrate=N/A speed=3.15x    frame=  244 fps= 94 q=35.5 size=N/A time=00:00:08.13 bitrate=N/A speed=3.14x    frame=  291 fps= 94 q=29.3 size=N/A time=00:00:09.70 bitrate=N/A speed=3.12x    frame=  340 fps= 93 q=34.9 size=N/A time=00:00:11.33 bitrate=N/A speed=3.11x    frame=  380 fps= 91 q=29.2 size=N/A time=00:00:12.63 bitrate=N/A speed=3.04x    frame=  427 fps= 92 q=36.0 size=N/A time=00:00:14.23 bitrate=N/A speed=3.05x    frame=  475 fps= 92 q=35.0 size=N/A time=00:00:15.83 bitrate=N/A speed=3.06x    frame=  508 fps= 89 q=27.6 size=N/A time=00:00:16.93 bitrate=N/A speed=2.98x    frame=  554 fps= 90 q=36.0 size=N/A time=00:00:18.46 bitrate=N/A speed=2.99x    [out#0/null @ 0x5d3416871140] video:3982kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=  600 fps= 90 q=36.0 Lsize=N/A time=00:00:19.96 bitrate=N/A speed=   3x    
+x265 [info]: frame I:      5, Avg QP:28.91  kb/s: 24663.84
+x265 [info]: frame P:    153, Avg QP:29.83  kb/s: 5074.07 
+x265 [info]: frame B:    442, Avg QP:35.43  kb/s: 172.00  
+x265 [info]: Weighted P-Frames: Y:6.5% UV:6.5%
+x265 [info]: consecutive B-frames: 5.1% 8.2% 13.3% 48.7% 24.7% 
+
+encoded 600 frames in 6.59s (91.09 fps), 1626.13 kb/s, Avg QP:33.95
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> av1 (libsvtav1))
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v1.7.0
+Svt[info]: SVT [build]  :	GCC 13.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Number of logical cores available: 32
+Svt[info]: Number of PPCS 173
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 161 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 35 
+Svt[info]: -------------------------------------------
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: av1, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libsvtav1
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    5 fps=4.6 q=36.0 size=N/A time=00:00:00.23 bitrate=N/A speed=0.217x    frame=   98 fps= 62 q=33.0 size=N/A time=00:00:03.33 bitrate=N/A speed=2.11x    frame=  153 fps= 68 q=35.0 size=N/A time=00:00:05.16 bitrate=N/A speed=2.29x    frame=  184 fps= 65 q=35.0 size=N/A time=00:00:06.20 bitrate=N/A speed= 2.2x    frame=  213 fps= 63 q=31.0 size=N/A time=00:00:07.16 bitrate=N/A speed=2.13x    frame=  239 fps= 61 q=32.0 size=N/A time=00:00:08.03 bitrate=N/A speed=2.05x    frame=  284 fps= 64 q=35.0 size=N/A time=00:00:09.53 bitrate=N/A speed=2.15x    frame=  309 fps= 62 q=30.0 size=N/A time=00:00:10.36 bitrate=N/A speed=2.09x    frame=  351 fps= 64 q=35.0 size=N/A time=00:00:11.76 bitrate=N/A speed=2.16x    frame=  415 fps= 70 q=35.0 size=N/A time=00:00:13.90 bitrate=N/A speed=2.33x    frame=  467 fps= 72 q=35.0 size=N/A time=00:00:15.63 bitrate=N/A speed=2.41x    frame=  515 fps= 74 q=11.0 size=N/A time=00:00:17.23 bitrate=N/A speed=2.46x    frame=  589 fps= 79 q=33.0 size=N/A time=00:00:19.70 bitrate=N/A speed=2.63x    frame=  651 fps= 81 q=35.0 size=N/A time=00:00:21.76 bitrate=N/A speed=2.72x    [out#0/null @ 0x575e791d8140] video:6218kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=  900 fps= 80 q=33.0 Lsize=N/A time=00:00:30.03 bitrate=N/A speed=2.66x    
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/ubuntu/benchkit/build/media/bbb_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    creation_time   : 2013-12-16T17:44:39.000000Z
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    composer        : Sacha Goedegebure
+  Duration: 00:10:34.60, start: 0.000000, bitrate: 3481 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2998 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: mp3 (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Audio: ac3 (ac-3 / 0x332D6361), 48000 Hz, 5.1(side), fltp, 320 kb/s (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:42.000000Z
+      handler_name    : GPAC ISO Audio Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      audio service type: main
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> av1 (libsvtav1))
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v1.7.0
+Svt[info]: SVT [build]  :	GCC 13.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Number of logical cores available: 32
+Svt[info]: Number of PPCS 173
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 161 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 35 
+Svt[info]: -------------------------------------------
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 1
+    compatible_brands: isomavc1
+    composer        : Sacha Goedegebure
+    title           : Big Buck Bunny, Sunflower version
+    artist          : Blender Foundation 2008, Janus Bager Kristensen 2013
+    comment         : Creative Commons Attribution 3.0 - http://bbb3d.renderfarming.net
+    genre           : Animation
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: av1, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 30 tbn (default)
+    Metadata:
+      creation_time   : 2013-12-16T17:44:39.000000Z
+      handler_name    : GPAC ISO Video Handler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libsvtav1
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    5 fps=4.7 q=36.0 size=N/A time=00:00:00.23 bitrate=N/A speed=0.219x    frame=   97 fps= 62 q=35.0 size=N/A time=00:00:03.30 bitrate=N/A speed=2.11x    frame=  153 fps= 67 q=35.0 size=N/A time=00:00:05.16 bitrate=N/A speed=2.27x    frame=  180 fps= 63 q=35.0 size=N/A time=00:00:06.06 bitrate=N/A speed=2.13x    frame=  213 fps= 63 q=31.0 size=N/A time=00:00:07.16 bitrate=N/A speed=2.11x    frame=  244 fps= 62 q=32.0 size=N/A time=00:00:08.16 bitrate=N/A speed=2.07x    frame=  281 fps= 63 q=26.0 size=N/A time=00:00:09.43 bitrate=N/A speed=2.12x    frame=  306 fps= 62 q=35.0 size=N/A time=00:00:10.26 bitrate=N/A speed=2.07x    frame=  350 fps= 64 q=29.0 size=N/A time=00:00:11.73 bitrate=N/A speed=2.14x    frame=  414 fps= 69 q=29.0 size=N/A time=00:00:13.86 bitrate=N/A speed=2.32x    frame=  469 fps= 72 q=32.0 size=N/A time=00:00:15.66 bitrate=N/A speed=2.41x    frame=  519 fps= 74 q=30.0 size=N/A time=00:00:17.36 bitrate=N/A speed=2.48x    frame=  596 fps= 79 q=35.0 size=N/A time=00:00:19.93 bitrate=N/A speed=2.66x    frame=  657 fps= 82 q=35.0 size=N/A time=00:00:21.96 bitrate=N/A speed=2.74x    [out#0/null @ 0x58695d7ac140] video:6218kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=  900 fps= 80 q=33.0 Lsize=N/A time=00:00:30.03 bitrate=N/A speed=2.68x    

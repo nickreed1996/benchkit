@@ -1,0 +1,93 @@
+### 2026-12-01T05:14:59+00:00 cpu.stress-ng
+stress-ng: info:  [40833] setting to a 15 secs run per stressor
+stress-ng: info:  [40833] dispatching hogs: 1 cpu
+stress-ng: info:  [40833] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [40833] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [40833]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [40833] cpu               32091     15.00     15.00      0.00      2139.12        2139.11
+stress-ng: info:  [40833] skipped: 0
+stress-ng: info:  [40833] passed: 1: cpu (1)
+stress-ng: info:  [40833] failed: 0
+stress-ng: info:  [40833] metrics untrustworthy: 0
+stress-ng: info:  [40833] successful run completed in 15.00 secs
+stress-ng: info:  [40905] setting to a 15 secs run per stressor
+stress-ng: info:  [40905] dispatching hogs: 32 cpu
+stress-ng: info:  [40905] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [40905] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [40905]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [40905] cpu              711524     15.00    479.92      0.03     47431.06        1482.50
+stress-ng: info:  [40905] skipped: 0
+stress-ng: info:  [40905] passed: 32: cpu (32)
+stress-ng: info:  [40905] failed: 0
+stress-ng: info:  [40905] metrics untrustworthy: 0
+stress-ng: info:  [40905] successful run completed in 15.01 secs
+stress-ng: info:  [40957] setting to a 15 secs run per stressor
+stress-ng: info:  [40957] dispatching hogs: 1 matrix
+stress-ng: info:  [40957] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [40957] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [40957]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [40957] matrix            59314     15.00     15.00      0.00      3954.16        3954.13
+stress-ng: info:  [40957] skipped: 0
+stress-ng: info:  [40957] passed: 1: matrix (1)
+stress-ng: info:  [40957] failed: 0
+stress-ng: info:  [40957] metrics untrustworthy: 0
+stress-ng: info:  [40957] successful run completed in 15.00 secs
+stress-ng: info:  [40971] setting to a 15 secs run per stressor
+stress-ng: info:  [40971] dispatching hogs: 32 matrix
+stress-ng: info:  [40971] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [40971] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [40971]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [40971] matrix          1194860     15.00    480.00      0.01     79650.98        2489.26
+stress-ng: info:  [40971] skipped: 0
+stress-ng: info:  [40971] passed: 32: matrix (32)
+stress-ng: info:  [40971] failed: 0
+stress-ng: info:  [40971] metrics untrustworthy: 0
+stress-ng: info:  [40971] successful run completed in 15.01 secs
+stress-ng: info:  [41013] setting to a 15 secs run per stressor
+stress-ng: info:  [41013] dispatching hogs: 1 vecmath
+stress-ng: info:  [41013] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [41013] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [41013]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [41013] vecmath           95695     15.00     15.00      0.00      6379.61        6379.57
+stress-ng: info:  [41013] skipped: 0
+stress-ng: info:  [41013] passed: 1: vecmath (1)
+stress-ng: info:  [41013] failed: 0
+stress-ng: info:  [41013] metrics untrustworthy: 0
+stress-ng: info:  [41013] successful run completed in 15.00 secs
+stress-ng: info:  [41024] setting to a 15 secs run per stressor
+stress-ng: info:  [41024] dispatching hogs: 32 vecmath
+stress-ng: info:  [41024] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: metrc: [41024] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [41024]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [41024] vecmath         2007027     15.00    479.95      0.01    133800.87        4181.69
+stress-ng: info:  [41024] skipped: 0
+stress-ng: info:  [41024] passed: 32: vecmath (32)
+stress-ng: info:  [41024] failed: 0
+stress-ng: info:  [41024] metrics untrustworthy: 0
+stress-ng: info:  [41024] successful run completed in 15.01 secs
+stress-ng: info:  [41076] setting to a 15 secs run per stressor
+stress-ng: info:  [41076] dispatching hogs: 1 cache
+stress-ng: info:  [41076] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: info:  [41077] cache: cache flags used: none
+stress-ng: info:  [41077] cache: use --cache-enable-all to enable all cache flags for heavier cache stressing
+stress-ng: metrc: [41076] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [41076]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [41076] cache          14253026     15.00     14.98      0.02    950197.41      950365.45
+stress-ng: info:  [41076] skipped: 0
+stress-ng: info:  [41076] passed: 1: cache (1)
+stress-ng: info:  [41076] failed: 0
+stress-ng: info:  [41076] metrics untrustworthy: 0
+stress-ng: info:  [41076] successful run completed in 15.00 secs
+stress-ng: info:  [41090] setting to a 15 secs run per stressor
+stress-ng: info:  [41090] dispatching hogs: 32 cache
+stress-ng: info:  [41090] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: info:  [41091] cache: cache flags used: none
+stress-ng: info:  [41091] cache: use --cache-enable-all to enable all cache flags for heavier cache stressing
+stress-ng: metrc: [41090] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [41090]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [41090] cache          32500479     15.00    127.69      0.58   2166093.87      253372.83
+stress-ng: info:  [41090] skipped: 0
+stress-ng: info:  [41090] passed: 32: cache (32)
+stress-ng: info:  [41090] failed: 0
+stress-ng: info:  [41090] metrics untrustworthy: 0
+stress-ng: info:  [41090] successful run completed in 15.02 secs

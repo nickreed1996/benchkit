@@ -1,0 +1,114 @@
+### 2026-12-01T05:21:46+00:00 real.blender-BMW27
+Blender 4.2.5 LTS (hash 27be13ad2d5a built 2024-12-17 01:31:17)
+Read blend: "/home/ubuntu/benchkit/build/scenes/BMW27.blend"
+Warning: region type 4 missing in space type "Info" (id: 7) - removing region
+Fra:1 Mem:47.45M (Peak 47.45M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Light
+Fra:1 Mem:47.45M (Peak 47.45M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Window
+Fra:1 Mem:47.45M (Peak 47.45M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsGlass
+Fra:1 Mem:47.55M (Peak 47.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lowerIntake
+Fra:1 Mem:47.57M (Peak 47.57M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | trimming
+Fra:1 Mem:47.76M (Peak 47.76M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsReflector
+Fra:1 Mem:48.24M (Peak 48.24M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsInterior2
+Fra:1 Mem:48.26M (Peak 48.30M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Cube
+Fra:1 Mem:48.71M (Peak 48.71M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsBulb
+Fra:1 Mem:48.94M (Peak 48.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | brakeAssembly
+Fra:1 Mem:49.05M (Peak 49.05M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsSeparator
+Fra:1 Mem:49.67M (Peak 49.67M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsInterior
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SideMirror
+Fra:1 Mem:52.23M (Peak 52.23M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireBolts
+Fra:1 Mem:58.75M (Peak 58.75M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRubber
+Fra:1 Mem:77.61M (Peak 79.21M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRoundel
+Fra:1 Mem:77.93M (Peak 79.21M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRim
+Fra:1 Mem:87.33M (Peak 91.88M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:65.44M (Peak 91.88M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading sidewall.jpg
+Fra:1 Mem:65.44M (Peak 91.88M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading plate.PNG
+Fra:1 Mem:65.44M (Peak 91.88M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading brake.jpg
+Fra:1 Mem:119.00M (Peak 253.78M) | Time:00:00.17 | Mem:66.25M, Peak:66.25M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:119.00M (Peak 253.78M) | Time:00:00.17 | Mem:66.25M, Peak:66.25M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:119.00M (Peak 253.78M) | Time:00:00.17 | Mem:66.25M, Peak:66.25M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:119.00M (Peak 253.78M) | Time:00:00.17 | Mem:66.25M, Peak:66.25M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Procedurals
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:119.09M (Peak 253.78M) | Time:00:00.17 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:119.12M (Peak 253.78M) | Time:00:00.17 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:119.12M (Peak 253.78M) | Time:00:00.17 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:119.12M (Peak 253.78M) | Time:00:00.17 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:119.12M (Peak 253.78M) | Time:00:00.17 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:125.82M (Peak 253.78M) | Time:00:00.18 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:134.47M (Peak 253.78M) | Time:00:00.18 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Cube.004 2/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Cube.013 7/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Cube.003 16/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Circle.003 29/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Mesh.018 23/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Cube.012 1/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:74.92M, Peak:74.92M | Scene, RenderLayer | Updating Geometry BVH Cylinder 30/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:76.69M, Peak:76.69M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:77.00M, Peak:77.00M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Building BVH 0%
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.18 | Mem:77.20M, Peak:77.20M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.19 | Mem:85.39M, Peak:85.39M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.19 | Mem:102.80M, Peak:106.71M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.19 | Mem:102.80M, Peak:106.71M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.19 | Mem:102.84M, Peak:106.71M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:134.46M (Peak 253.78M) | Time:00:00.19 | Mem:102.84M, Peak:106.71M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:102.84M, Peak:106.71M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.15M, Peak:118.15M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.15M, Peak:118.15M | Scene, RenderLayer | Updating Primitive Offsets
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.15M, Peak:118.15M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.15M, Peak:118.15M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.15M, Peak:118.15M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.23M, Peak:118.23M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:149.78M (Peak 253.78M) | Time:00:00.20 | Mem:118.23M, Peak:118.23M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:150.16M (Peak 253.78M) | Time:00:00.20 | Mem:118.62M, Peak:118.62M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:152.16M (Peak 253.78M) | Time:00:00.20 | Mem:120.62M, Peak:120.62M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:152.17M (Peak 253.78M) | Time:00:00.20 | Mem:120.54M, Peak:120.62M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:152.17M (Peak 253.78M) | Time:00:00.20 | Mem:120.63M, Peak:120.63M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:152.17M (Peak 253.78M) | Time:00:00.20 | Mem:120.63M, Peak:120.63M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:152.17M (Peak 253.78M) | Time:00:00.20 | Mem:120.63M, Peak:120.63M | Scene, RenderLayer | Sample 0/400
+Fra:1 Mem:164.14M (Peak 253.78M) | Time:00:00.27 | Remaining:00:28.31 | Mem:132.50M, Peak:132.50M | Scene, RenderLayer | Sample 1/400
+Fra:1 Mem:176.01M (Peak 253.78M) | Time:00:26.27 | Mem:132.50M, Peak:132.50M | Scene, RenderLayer | Sample 400/400
+Fra:1 Mem:176.01M (Peak 253.78M) | Time:00:26.27 | Mem:132.50M, Peak:132.50M | Scene, RenderLayer | Finished
+Fra:1 Mem:40.76M (Peak 253.78M) | Time:00:26.27 | Compositing
+Fra:1 Mem:44.69M (Peak 253.78M) | Time:00:26.28 | Compositing | Initializing execution
+Fra:1 Mem:44.71M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 2-34
+Fra:1 Mem:44.71M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 3-34
+Fra:1 Mem:52.68M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 4-34
+Fra:1 Mem:52.68M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 5-34
+Fra:1 Mem:52.68M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 6-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 7-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 8-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 9-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 10-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.29 | Compositing | Operation 11-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.31 | Compositing | Operation 12-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.31 | Compositing | Operation 13-34
+Fra:1 Mem:54.66M (Peak 253.78M) | Time:00:26.31 | Compositing | Operation 14-34
+Fra:1 Mem:60.59M (Peak 253.78M) | Time:00:26.31 | Compositing | Operation 15-34
+Fra:1 Mem:60.59M (Peak 253.78M) | Time:00:26.32 | Compositing | Operation 16-34
+Fra:1 Mem:60.59M (Peak 253.78M) | Time:00:26.32 | Compositing | Operation 17-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.33 | Compositing | Operation 18-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.33 | Compositing | Operation 19-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.33 | Compositing | Operation 20-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.34 | Compositing | Operation 21-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.34 | Compositing | Operation 22-34
+Fra:1 Mem:76.21M (Peak 253.78M) | Time:00:26.34 | Compositing | Operation 23-34
+Fra:1 Mem:84.12M (Peak 253.78M) | Time:00:26.35 | Compositing | Operation 24-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.35 | Compositing | Operation 25-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.35 | Compositing | Operation 26-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.35 | Compositing | Operation 27-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.35 | Compositing | Operation 28-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.36 | Compositing | Operation 29-34
+Fra:1 Mem:76.41M (Peak 253.78M) | Time:00:26.36 | Compositing | Operation 30-34
+Fra:1 Mem:68.50M (Peak 253.78M) | Time:00:26.37 | Compositing | Operation 31-34
+Fra:1 Mem:62.57M (Peak 253.78M) | Time:00:26.37 | Compositing | Operation 32-34
+Fra:1 Mem:62.57M (Peak 253.78M) | Time:00:26.37 | Compositing | Operation 33-34
+Fra:1 Mem:52.68M (Peak 253.78M) | Time:00:26.37 | Compositing | Operation 34-34
+Fra:1 Mem:52.68M (Peak 253.78M) | Time:00:26.37 | Compositing | Operation 35-34
+Saved: '/home/ubuntu/benchkit/results/5950X-radeon7-baseline-2026-11-30/raw/blender-BMW27-0001.png'
+Time: 00:26.78 (Saving: 00:00.40)
+
+
+Blender quit
