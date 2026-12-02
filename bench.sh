@@ -42,6 +42,9 @@ load=$(cut -d' ' -f1 /proc/loadavg)
 systemctl is-active --quiet llama-server 2>/dev/null && problems+=("llama-server is running (sudo systemctl stop llama-server)")
 vram=$(cat /sys/class/drm/card*/device/mem_info_vram_used 2>/dev/null | sort -n | tail -1)
 [ -n "$vram" ] && [ "$vram" -gt 1500000000 ] && problems+=("$((vram / 1000000)) MB of VRAM in use")
+if [ -e /dev/dri/renderD128 ] && ! [ -r /dev/dri/renderD128 ]; then
+    problems+=("no access to the GPU (/dev/dri/renderD128): add $USER to the render and video groups, then log in again")
+fi
 if [ ${#problems[@]} -gt 0 ]; then
     printf 'not quiet: %s\n' "${problems[@]}" >&2
     [ $FORCE = 1 ] || { echo "stop those, or use --force (the results will say so)" >&2; exit 1; }

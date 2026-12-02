@@ -1,0 +1,89 @@
+### 2026-12-02T05:33:51+00:00 ai.stable-diffusion
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon VII (RADV VEGA20) (radv) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+[I] Detected model family: SD 1.x (sd-v1-5-Q8_0.gguf) --- generation.cpp:126
+[I] loading 1/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##################################################| 1/1 -   0.19MB/s[K
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+[I] flash attention auto: Vulkan0 -> on (probe: normal 2.591 ms, flash 1.380 ms) --- flash_attn.cpp:98
+[W] conv2d direct auto: Vulkan0 -> off (probe output check failed) --- conv_direct.cpp:79
+[W] conv3d direct auto: Vulkan0 -> off (probe output check failed) --- conv_direct.cpp:79
+[I] Diffusion model weights: 1398.81 MiB --- model_runtime.cpp:485
+[I] Conditioner model weights: 125.20 MiB --- model_runtime.cpp:485
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:485
+[I] loading 196/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |###############                                   |  58/196 -   0.00MB/s[K  |##################################################| 196/196 - 608.27MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.06s) --- model_loader.cpp:1458
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[I] get_sigmas with discrete scheduler --- denoiser.hpp:1132
+[I] sampling started: method=euler_a, steps=20 --- sampling.cpp:60
+[I] loading 686/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |#####                                             |  63/686 -   0.00MB/s[K  |###################                               | 258/686 - 967.17MB/s[K  |############################                      | 382/686 -   1.21GB/s[K  |########################################          | 536/686 -   1.28GB/s[K  |################################################# | 669/686 -   1.40GB/s[K  |##################################################| 686/686 -   1.36GB/s[K
+[I] loading tensors completed, taking 1.00s (read: 0.03s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.89s) --- model_loader.cpp:1458
+  |==>                                               |  1/20 -   1.62s/it - ETA 00:30[K  |=====>                                            |  2/20 -   2.96it/s - ETA 00:17[K  |=======>                                          |  3/20 -   2.85it/s - ETA 00:13[K  |==========>                                       |  4/20 -   2.72it/s - ETA 00:10[K  |============>                                     |  5/20 -   2.63it/s - ETA 00:09[K  |===============>                                  |  6/20 -   2.65it/s - ETA 00:08[K  |=================>                                |  7/20 -   2.62it/s - ETA 00:07[K  |====================>                             |  8/20 -   2.61it/s - ETA 00:06[K  |======================>                           |  9/20 -   2.55it/s - ETA 00:05[K  |=========================>                        | 10/20 -   2.59it/s - ETA 00:04[K  |===========================>                      | 11/20 -   2.49it/s - ETA 00:04[K  |==============================>                   | 12/20 -   2.58it/s - ETA 00:03[K  |================================>                 | 13/20 -   2.57it/s - ETA 00:03[K  |===================================>              | 14/20 -   2.56it/s - ETA 00:02[K  |=====================================>            | 15/20 -   2.48it/s - ETA 00:02[K  |========================================>         | 16/20 -   2.56it/s - ETA 00:01[K  |==========================================>       | 17/20 -   2.47it/s - ETA 00:01[K  |=============================================>    | 18/20 -   2.54it/s - ETA 00:00[K  |===============================================>  | 19/20 -   2.48it/s - ETA 00:00[K  |==================================================| 20/20 -   2.54it/s[K
+[I] sampling completed, taking 8.94s --- sampling.cpp:99
+[I] loading 140/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |#######################                           |  63/140 -   0.00MB/s[K  |##################################################| 140/140 - 462.56MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.07s) --- model_loader.cpp:1458
+[I] computing vae decode graph completed, taking 0.87s --- vae.hpp:372
+[I] save result image 0 to '/home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01/raw/sd-vulkan.png' (success) --- main.cpp:451
+[I] 1/1 images saved --- main.cpp:527
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon VII (RADV VEGA20) (radv) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+[I] Detected model family: SD 1.x (sd-v1-5-Q8_0.gguf) --- generation.cpp:126
+[I] loading 1/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##################################################| 1/1 -   0.17MB/s[K
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+[I] flash attention auto: Vulkan0 -> on (probe: normal 2.430 ms, flash 1.356 ms) --- flash_attn.cpp:98
+[W] conv2d direct auto: Vulkan0 -> off (probe output check failed) --- conv_direct.cpp:79
+[W] conv3d direct auto: Vulkan0 -> off (probe output check failed) --- conv_direct.cpp:79
+[I] Diffusion model weights: 1398.81 MiB --- model_runtime.cpp:485
+[I] Conditioner model weights: 125.20 MiB --- model_runtime.cpp:485
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:485
+[I] loading 196/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |###############                                   |  58/196 -   0.00MB/s[K  |##################################################| 196/196 - 608.27MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.08s) --- model_loader.cpp:1458
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[I] get_sigmas with discrete scheduler --- denoiser.hpp:1132
+[I] sampling started: method=euler_a, steps=20 --- sampling.cpp:60
+[I] loading 686/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |#####                                             |  62/686 -   0.00MB/s[K  |#####################                             | 283/686 -   1.06GB/s[K  |#############################                     | 389/686 -   1.26GB/s[K  |########################################          | 536/686 -   1.41GB/s[K  |############################################      | 597/686 -   1.45GB/s[K  |##################################################| 686/686 -   1.34GB/s[K
+[I] loading tensors completed, taking 1.02s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.95s) --- model_loader.cpp:1458
+  |==>                                               |  1/20 -   1.38s/it - ETA 00:26[K  |=====>                                            |  2/20 -   2.68it/s - ETA 00:15[K  |=======>                                          |  3/20 -   2.70it/s - ETA 00:12[K  |==========>                                       |  4/20 -   2.54it/s - ETA 00:10[K  |============>                                     |  5/20 -   2.52it/s - ETA 00:08[K  |===============>                                  |  6/20 -   2.56it/s - ETA 00:07[K  |=================>                                |  7/20 -   2.54it/s - ETA 00:06[K  |====================>                             |  8/20 -   2.52it/s - ETA 00:06[K  |======================>                           |  9/20 -   2.44it/s - ETA 00:05[K  |=========================>                        | 10/20 -   2.52it/s - ETA 00:04[K  |===========================>                      | 11/20 -   2.43it/s - ETA 00:04[K  |==============================>                   | 12/20 -   2.52it/s - ETA 00:03[K  |================================>                 | 13/20 -   2.40it/s - ETA 00:03[K  |===================================>              | 14/20 -   2.51it/s - ETA 00:02[K  |=====================================>            | 15/20 -   2.42it/s - ETA 00:02[K  |========================================>         | 16/20 -   2.47it/s - ETA 00:01[K  |==========================================>       | 17/20 -   2.42it/s - ETA 00:01[K  |=============================================>    | 18/20 -   2.45it/s - ETA 00:00[K  |===============================================>  | 19/20 -   2.44it/s - ETA 00:00[K  |==================================================| 20/20 -   2.49it/s[K
+[I] sampling completed, taking 8.97s --- sampling.cpp:99
+[I] loading 140/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |#######################                           |  63/140 -   0.00MB/s[K  |##################################################| 140/140 - 464.83MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.09s) --- model_loader.cpp:1458
+[I] computing vae decode graph completed, taking 0.81s --- vae.hpp:372
+[I] save result image 0 to '/home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01/raw/sd-vulkan.png' (success) --- main.cpp:451
+[I] 1/1 images saved --- main.cpp:527
+[I] Detected model family: SD 1.x (sd-v1-5-Q8_0.gguf) --- generation.cpp:126
+[I] loading 1/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##################################################| 1/1 -   0.17MB/s[K
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+[I] flash attention auto: CPU -> on (CPU) --- flash_attn.cpp:70
+[I] conv2d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] conv3d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] Diffusion model weights: 1398.81 MiB --- model_runtime.cpp:485
+[I] Conditioner model weights: 125.20 MiB --- model_runtime.cpp:485
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:485
+[I] loading 196/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##################################################| 196/196 -   3.69GB/s[K
+[I] loading tensors completed, taking 0.03s (read: 0.01s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[I] get_sigmas with discrete scheduler --- denoiser.hpp:1132
+[I] sampling started: method=euler_a, steps=20 --- sampling.cpp:60
+[I] loading 686/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##########################                        | 343/686 -   4.72GB/s[K  |##################################################| 686/686 -   6.41GB/s[K
+[I] loading tensors completed, taking 0.21s (read: 0.04s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+  |==>                                               |  1/20 -   4.22s/it - ETA 01:20[K  |=====>                                            |  2/20 -   1.88s/it - ETA 00:54[K  |=======>                                          |  3/20 -   1.87s/it - ETA 00:45[K  |==========>                                       |  4/20 -   1.87s/it - ETA 00:39[K  |============>                                     |  5/20 -   1.87s/it - ETA 00:35[K  |===============>                                  |  6/20 -   1.87s/it - ETA 00:31[K  |=================>                                |  7/20 -   1.88s/it - ETA 00:28[K  |====================>                             |  8/20 -   1.88s/it - ETA 00:25[K  |======================>                           |  9/20 -   1.88s/it - ETA 00:23[K  |=========================>                        | 10/20 -   1.87s/it - ETA 00:21[K  |===========================>                      | 11/20 -   1.88s/it - ETA 00:18[K  |==============================>                   | 12/20 -   1.88s/it - ETA 00:16[K  |================================>                 | 13/20 -   1.89s/it - ETA 00:14[K  |===================================>              | 14/20 -   1.89s/it - ETA 00:12[K  |=====================================>            | 15/20 -   1.88s/it - ETA 00:10[K  |========================================>         | 16/20 -   1.88s/it - ETA 00:08[K  |==========================================>       | 17/20 -   1.88s/it - ETA 00:06[K  |=============================================>    | 18/20 -   1.88s/it - ETA 00:04[K  |===============================================>  | 19/20 -   1.88s/it - ETA 00:02[K  |==================================================| 20/20 -   1.89s/it[K
+[I] sampling completed, taking 39.91s --- sampling.cpp:99
+[I] loading 140/1131 tensors from /srv/models/bench/sd-v1-5-Q8_0.gguf --- model_loader.cpp:1188
+  |##################################################| 140/140 -   8.38GB/s[K
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1458
+[I] computing vae decode graph completed, taking 24.28s --- vae.hpp:372
+[I] save result image 0 to '/home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01/raw/sd-cpu.png' (success) --- main.cpp:451
+[I] 1/1 images saved --- main.cpp:527

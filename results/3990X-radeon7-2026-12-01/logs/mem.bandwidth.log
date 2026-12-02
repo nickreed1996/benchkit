@@ -1,0 +1,31 @@
+### 2026-12-02T04:55:46+00:00 mem.bandwidth
+threads=1 n=200000000 check=4.03655e+12
+t=1 copy 26.5
+scale 26.0
+add 29.4
+triad 29.5
+threads=1 n=200000000 check=4.03655e+12
+t=1 copy 26.5
+scale 26.0
+add 29.4
+triad 29.5
+threads=64 n=200000000 check=4.03655e+12
+t=64 copy 52.3
+scale 51.8
+add 58.1
+triad 58.6
+threads=64 n=200000000 check=4.03655e+12
+t=64 copy 52.3
+scale 51.8
+add 58.1
+triad 58.6
+threads=128 n=200000000 check=4.03655e+12
+t=128 copy 50.9
+scale 50.4
+add 56.0
+triad 56.4
+threads=128 n=200000000 check=4.03655e+12
+t=128 copy 50.8
+scale 50.4
+add 56.0
+triad 56.4

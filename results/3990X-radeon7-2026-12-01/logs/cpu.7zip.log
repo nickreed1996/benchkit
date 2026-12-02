@@ -1,0 +1,216 @@
+### 2026-12-02T04:49:01+00:00 cpu.7zip
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt1
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4297  4334  4318  4310  4310  4307  4300
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:    437 MB,  # Benchmark threads:      1
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:       7190   100   6977   6995  |      56465   100   4830   4821
+23:       5878   100   6008   5990  |      56258   100   4873   4870
+24:       5288   100   5686   5686  |      55773   100   4902   4896
+25:       4949   100   5646   5651  |      54833   100   4887   4881
+----------------------------------  | ------------------------------
+Avr:      5827   100   6079   6081  |      55832   100   4873   4867
+Tot:             100   5476   5474
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt2
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4233  4302  4289  4294  4289  4288  4288
+2T CPU Freq (MHz): 200% 4268   200% 4271  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:    444 MB,  # Benchmark threads:      2
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      14639   171   8315  14241  |     112469   200   4802   9603
+23:      14527   192   7717  14802  |     111776   200   4838   9675
+24:      14147   199   7656  15212  |     110921   200   4872   9738
+25:      13580   195   7942  15505  |     109093   200   4862   9710
+----------------------------------  | ------------------------------
+Avr:     14223   189   7908  14940  |     111065   200   4844   9681
+Tot:             195   6376  12311
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt4
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4242  4287  4283  4285  4285  4283  4286
+4T CPU Freq (MHz): 401% 4235   398% 4250  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:    889 MB,  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      29073   362   7807  28282  |     223079   399   4765  19032
+23:      28218   398   7220  28751  |     221817   400   4799  19194
+24:      27473   393   7510  29540  |     220304   399   4844  19333
+25:      26046   384   7737  29739  |     216041   399   4822  19227
+----------------------------------  | ------------------------------
+Avr:     27703   385   7569  29078  |     220310   399   4808  19196
+Tot:             392   6188  24137
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt8
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4226  4282  4300  4303  4296  4303  4310
+8T CPU Freq (MHz): 799% 4151   796% 4191  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:   1779 MB,  # Benchmark threads:      8
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      56659   709   7770  55118  |     443695   798   4741  37835
+23:      53919   769   7144  54937  |     442238   799   4789  38255
+24:      51279   769   7167  55135  |     433518   791   4809  38037
+25:      50229   761   7535  57349  |     428722   795   4801  38147
+----------------------------------  | ------------------------------
+Avr:     53021   752   7404  55635  |     437043   796   4785  38068
+Tot:             774   6095  46852
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt16
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4211  4221  4220  4213  4227  4283  4285
+16T CPU Freq (MHz): 1592% 4157   1594% 4157  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:   3559 MB,  # Benchmark threads:     16
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     110620  1465   7347 107612  |     876695  1597   4682  74756
+23:     100809  1496   6867 102713  |     860058  1581   4705  74401
+24:      96370  1493   6942 103618  |     862139  1597   4738  75646
+25:      89320  1426   7154 101983  |     836299  1576   4720  74406
+----------------------------------  | ------------------------------
+Avr:     99280  1470   7077 103981  |     858798  1588   4711  74802
+Tot:            1529   5894  89392
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt32
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4198  4213  4211  4211  4252  4281  4286
+32T CPU Freq (MHz): 3175% 4125   3192% 4137  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:   7119 MB,  # Benchmark threads:     32
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     193215  2842   6614 187960  |    1697871  3192   4535 144759
+23:     167195  2761   6171 170353  |    1674327  3174   4563 144852
+24:     151738  2662   6130 163150  |    1651942  3186   4550 144953
+25:     140811  2592   6202 160773  |    1586091  3118   4526 141115
+----------------------------------  | ------------------------------
+Avr:    163240  2714   6279 170559  |    1652558  3168   4543 143920
+Tot:            2941   5411 157239
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt64
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4124  4131  4134  4138  4201  4211  4216
+64T CPU Freq (MHz): 6320% 4016   6362% 4053  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:  14239 MB,  # Benchmark threads:     64
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     301354  5881   4985 293157  |    2905087  6364   3892 247693
+23:     225929  5073   4538 230195  |    2867284  6357   3902 248066
+24:     206761  5218   4260 222310  |    2828004  6364   3899 248144
+25:     163845  5042   3710 187072  |    2656704  6109   3869 236357
+----------------------------------  | ------------------------------
+Avr:    224472  5304   4373 233184  |    2814270  6298   3891 245065
+Tot:            5801   4132 239124
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:128 OPEN_MAX:1024
+
+ mt128
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 6.8.0-151-generic : #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 : x86_64
+PageSize:4KB THP:madvise hwcap:2 hwcap2:2
+AMD Ryzen Threadripper 3990X 64-Core Processor (830F10) 
+
+1T CPU Freq (MHz):  4135  4133  4135  4203  4209  4206  4211
+64T CPU Freq (MHz): 6333% 4012   6358% 4027  
+
+RAM size:  128661 MB,  # CPU hardware threads: 128
+RAM usage:  28478 MB,  # Benchmark threads:    128
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:     321913 10425   3004 313158  |    4394335 12753   2938 374670
+23:     215740  8811   2495 219814  |    4322099 12742   2934 373914
+24:     155049  9199   1812 166709  |    4221906 12697   2918 370449
+25:     128800  9679   1519 147059  |    3869752 11962   2878 344292
+----------------------------------  | ------------------------------
+Avr:    205376  9529   2208 211685  |    4202023 12539   2917 365831
+Tot:           11034   2562 288758

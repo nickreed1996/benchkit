@@ -1,0 +1,1392 @@
+{
+ "old": "5950X-radeon7-baseline-2026-11-30",
+ "new": "3990X-radeon7-2026-12-01",
+ "rows": [
+  {
+   "test": "cpu.sysbench",
+   "metric": "events/s t=1",
+   "params": "",
+   "old": 2156.59,
+   "new": 820.88,
+   "unit": "events/s",
+   "uplift": 0.3806379515809681
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=1",
+   "params": "",
+   "old": 7197,
+   "new": 5474,
+   "unit": "MIPS",
+   "uplift": 0.7605946922328748
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=1",
+   "params": "",
+   "old": 8205,
+   "new": 6081,
+   "unit": "MIPS",
+   "uplift": 0.7411334552102377
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=1",
+   "params": "",
+   "old": 6188,
+   "new": 4867,
+   "unit": "MIPS",
+   "uplift": 0.7865223012281836
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=2",
+   "params": "",
+   "old": 15721,
+   "new": 12311,
+   "unit": "MIPS",
+   "uplift": 0.7830926785827873
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=2",
+   "params": "",
+   "old": 19060,
+   "new": 14940,
+   "unit": "MIPS",
+   "uplift": 0.7838405036726128
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=2",
+   "params": "",
+   "old": 12382,
+   "new": 9681,
+   "unit": "MIPS",
+   "uplift": 0.7818607656275238
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=4",
+   "params": "",
+   "old": 30551,
+   "new": 24137,
+   "unit": "MIPS",
+   "uplift": 0.7900559719812772
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=4",
+   "params": "",
+   "old": 36939,
+   "new": 29078,
+   "unit": "MIPS",
+   "uplift": 0.7871896911123745
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=4",
+   "params": "",
+   "old": 24164,
+   "new": 19196,
+   "unit": "MIPS",
+   "uplift": 0.794404899851018
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=8",
+   "params": "",
+   "old": 57304,
+   "new": 46852,
+   "unit": "MIPS",
+   "uplift": 0.8176043557168784
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=8",
+   "params": "",
+   "old": 67640,
+   "new": 55635,
+   "unit": "MIPS",
+   "uplift": 0.8225162625665287
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=8",
+   "params": "",
+   "old": 46969,
+   "new": 38068,
+   "unit": "MIPS",
+   "uplift": 0.8104920266558794
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=16",
+   "params": "",
+   "old": 98180,
+   "new": 89392,
+   "unit": "MIPS",
+   "uplift": 0.9104909350173152
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=16",
+   "params": "",
+   "old": 106571,
+   "new": 103981,
+   "unit": "MIPS",
+   "uplift": 0.9756969532049057
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=16",
+   "params": "",
+   "old": 89788,
+   "new": 74802,
+   "unit": "MIPS",
+   "uplift": 0.8330957366240478
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=32",
+   "params": "",
+   "old": 133000,
+   "new": 157239,
+   "unit": "MIPS",
+   "uplift": 1.1822481203007518
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=32",
+   "params": "",
+   "old": 128057,
+   "new": 170559,
+   "unit": "MIPS",
+   "uplift": 1.331899076192633
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=32",
+   "params": "",
+   "old": 137943,
+   "new": 143920,
+   "unit": "MIPS",
+   "uplift": 1.0433294911666413
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "sha256 MB/s t=1",
+   "params": "",
+   "old": 2354.8,
+   "new": 2050.9,
+   "unit": "MB/s",
+   "uplift": 0.8709444538814336
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "aes-256-gcm MB/s t=1",
+   "params": "",
+   "old": 5792.5,
+   "new": 4516.1,
+   "unit": "MB/s",
+   "uplift": 0.7796460940871818
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "rsa4096 sign/s t=1",
+   "params": "",
+   "old": 318.8,
+   "new": 294.8,
+   "unit": "sign/s",
+   "uplift": 0.9247176913425345
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "cpu bogo-ops/s t=1",
+   "params": "",
+   "old": 2139.12,
+   "new": 1716.31,
+   "unit": "bogo-ops/s",
+   "uplift": 0.8023439545233554
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "matrix bogo-ops/s t=1",
+   "params": "",
+   "old": 3954.16,
+   "new": 3545.43,
+   "unit": "bogo-ops/s",
+   "uplift": 0.8966329131851013
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "vecmath bogo-ops/s t=1",
+   "params": "",
+   "old": 6379.61,
+   "new": 5150.7,
+   "unit": "bogo-ops/s",
+   "uplift": 0.807369102499996
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "cache bogo-ops/s t=1",
+   "params": "",
+   "old": 950197.41,
+   "new": 612162.28,
+   "unit": "bogo-ops/s",
+   "uplift": 0.644247472743585
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "copy GB/s t=1",
+   "params": "",
+   "old": 27.85,
+   "new": 26.5,
+   "unit": "GB/s",
+   "uplift": 0.9515260323159784
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "scale GB/s t=1",
+   "params": "",
+   "old": 26.45,
+   "new": 26.0,
+   "unit": "GB/s",
+   "uplift": 0.9829867674858224
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "add GB/s t=1",
+   "params": "",
+   "old": 30.200000000000003,
+   "new": 29.4,
+   "unit": "GB/s",
+   "uplift": 0.9735099337748343
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "triad GB/s t=1",
+   "params": "",
+   "old": 31.35,
+   "new": 29.5,
+   "unit": "GB/s",
+   "uplift": 0.9409888357256778
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 16 KiB",
+   "params": "",
+   "old": 0.85,
+   "new": 0.97,
+   "unit": "ns",
+   "uplift": 0.8762886597938144
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 32 KiB",
+   "params": "",
+   "old": 0.86,
+   "new": 0.93,
+   "unit": "ns",
+   "uplift": 0.9247311827956989
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 64 KiB",
+   "params": "",
+   "old": 2.52,
+   "new": 2.26,
+   "unit": "ns",
+   "uplift": 1.1150442477876108
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 128 KiB",
+   "params": "",
+   "old": 2.53,
+   "new": 2.59,
+   "unit": "ns",
+   "uplift": 0.9768339768339768
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 256 KiB",
+   "params": "",
+   "old": 2.53,
+   "new": 2.75,
+   "unit": "ns",
+   "uplift": 0.9199999999999999
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 512 KiB",
+   "params": "",
+   "old": 2.59,
+   "new": 2.87,
+   "unit": "ns",
+   "uplift": 0.9024390243902438
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 1024 KiB",
+   "params": "",
+   "old": 8.21,
+   "new": 7.31,
+   "unit": "ns",
+   "uplift": 1.1231190150478798
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 2048 KiB",
+   "params": "",
+   "old": 8.9,
+   "new": 8.22,
+   "unit": "ns",
+   "uplift": 1.0827250608272505
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 4096 KiB",
+   "params": "",
+   "old": 9.4,
+   "new": 8.65,
+   "unit": "ns",
+   "uplift": 1.0867052023121386
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 8192 KiB",
+   "params": "",
+   "old": 9.66,
+   "new": 8.85,
+   "unit": "ns",
+   "uplift": 1.0915254237288137
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 16384 KiB",
+   "params": "",
+   "old": 9.79,
+   "new": 9.7,
+   "unit": "ns",
+   "uplift": 1.0092783505154639
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 32768 KiB",
+   "params": "",
+   "old": 10.2,
+   "new": 65.55,
+   "unit": "ns",
+   "uplift": 0.15560640732265446
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 65536 KiB",
+   "params": "",
+   "old": 48.95,
+   "new": 75.71,
+   "unit": "ns",
+   "uplift": 0.6465460309074099
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 131072 KiB",
+   "params": "",
+   "old": 65.1,
+   "new": 80.57,
+   "unit": "ns",
+   "uplift": 0.8079930495221547
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 262144 KiB",
+   "params": "",
+   "old": 73.33,
+   "new": 83.83,
+   "unit": "ns",
+   "uplift": 0.8747465107956579
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 524288 KiB",
+   "params": "",
+   "old": 74.57,
+   "new": 85.42,
+   "unit": "ns",
+   "uplift": 0.8729805666120346
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 1048576 KiB",
+   "params": "",
+   "old": 77.53,
+   "new": 86.2,
+   "unit": "ns",
+   "uplift": 0.8994199535962877
+  },
+  {
+   "test": "mem.latency",
+   "metric": "latency ns @ 2097152 KiB",
+   "params": "",
+   "old": 75.58,
+   "new": 86.6,
+   "unit": "ns",
+   "uplift": 0.8727482678983834
+  },
+  {
+   "test": "real.ffmpeg",
+   "metric": "x264-medium 1080p fps",
+   "params": "",
+   "old": 223.62,
+   "new": 186.935,
+   "unit": "fps",
+   "uplift": 0.8359493784098023
+  },
+  {
+   "test": "real.ffmpeg",
+   "metric": "x265-medium 1080p fps",
+   "params": "",
+   "old": 88.15,
+   "new": 56.615,
+   "unit": "fps",
+   "uplift": 0.6422575155984118
+  },
+  {
+   "test": "real.ffmpeg",
+   "metric": "svt-av1-p8 1080p fps",
+   "params": "",
+   "old": 78.08,
+   "new": 60.14,
+   "unit": "fps",
+   "uplift": 0.7702356557377049
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=1",
+   "params": "",
+   "old": 98.96,
+   "new": 126.488,
+   "unit": "s",
+   "uplift": 0.7823667067231673
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=2",
+   "params": "",
+   "old": 51.627,
+   "new": 65.108,
+   "unit": "s",
+   "uplift": 0.7929440314554279
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=4",
+   "params": "",
+   "old": 27.837,
+   "new": 34.218,
+   "unit": "s",
+   "uplift": 0.813519200420831
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=8",
+   "params": "",
+   "old": 15.348,
+   "new": 18.97,
+   "unit": "s",
+   "uplift": 0.8090669478123353
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=16",
+   "params": "",
+   "old": 9.347,
+   "new": 11.308,
+   "unit": "s",
+   "uplift": 0.8265829501238061
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=32",
+   "params": "",
+   "old": 8.436,
+   "new": 7.69,
+   "unit": "s",
+   "uplift": 1.097009102730819
+  },
+  {
+   "test": "real.blender-BMW27",
+   "metric": "BMW27 CPU render",
+   "params": "",
+   "old": 27.138,
+   "new": 11.507,
+   "unit": "s",
+   "uplift": 2.358390544885722
+  },
+  {
+   "test": "real.blender-classroom",
+   "metric": "classroom CPU render",
+   "params": "",
+   "old": 181.341,
+   "new": 73.316,
+   "unit": "s",
+   "uplift": 2.473416443886737
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=1 ngl=0",
+   "old": 4.501305,
+   "new": 2.909531,
+   "unit": "t/s",
+   "uplift": 0.6463749956956926
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=2 ngl=0",
+   "old": 7.52535,
+   "new": 5.649276,
+   "unit": "t/s",
+   "uplift": 0.7506994359066356
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=4 ngl=0",
+   "old": 9.760355,
+   "new": 10.271539,
+   "unit": "t/s",
+   "uplift": 1.0523735048571492
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=8 ngl=0",
+   "old": 10.602952,
+   "new": 15.678745,
+   "unit": "t/s",
+   "uplift": 1.4787150785932068
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=16 ngl=0",
+   "old": 10.216307,
+   "new": 17.734586,
+   "unit": "t/s",
+   "uplift": 1.7359096589403586
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=32 ngl=0",
+   "old": 9.578935,
+   "new": 17.875802,
+   "unit": "t/s",
+   "uplift": 1.8661575634452057
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "pp512",
+   "params": "t=8 ngl=0",
+   "old": 70.226088,
+   "new": 56.976548,
+   "unit": "t/s",
+   "uplift": 0.8113302281625028
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "pp512",
+   "params": "t=16 ngl=0",
+   "old": 113.588517,
+   "new": 107.589029,
+   "unit": "t/s",
+   "uplift": 0.9471822666722552
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "pp512",
+   "params": "t=32 ngl=0",
+   "old": 110.544797,
+   "new": 185.608389,
+   "unit": "t/s",
+   "uplift": 1.67903324296665
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "prompt t/s, 1 parallel x 2048",
+   "params": "",
+   "old": 198.399323,
+   "new": 194.062698,
+   "unit": "t/s",
+   "uplift": 0.9781419365024748
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "generation t/s total, 1 parallel x 128",
+   "params": "",
+   "old": 11.928343,
+   "new": 13.946373,
+   "unit": "t/s",
+   "uplift": 1.1691794073996697
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "prompt t/s, 2 parallel x 2048",
+   "params": "",
+   "old": 275.897491,
+   "new": 269.429443,
+   "unit": "t/s",
+   "uplift": 0.9765563362807094
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "generation t/s total, 2 parallel x 128",
+   "params": "",
+   "old": 16.442087,
+   "new": 21.571993,
+   "unit": "t/s",
+   "uplift": 1.311998470753743
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "prompt t/s, 4 parallel x 2048",
+   "params": "",
+   "old": 271.50412,
+   "new": 266.373993,
+   "unit": "t/s",
+   "uplift": 0.981104791337973
+  },
+  {
+   "test": "ai.llama-prod-parallel",
+   "metric": "generation t/s total, 4 parallel x 128",
+   "params": "",
+   "old": 20.115463,
+   "new": 26.40037,
+   "unit": "t/s",
+   "uplift": 1.3124415779045207
+  },
+  {
+   "test": "ai.whisper",
+   "metric": "encoder ms (gpu)",
+   "params": "",
+   "old": 331.68,
+   "new": 330.84,
+   "unit": "ms",
+   "uplift": 1.0025389916575989
+  },
+  {
+   "test": "ai.whisper",
+   "metric": "transcribe 220s speech, x realtime (gpu)",
+   "params": "",
+   "old": 37.435,
+   "new": 35.739999999999995,
+   "unit": "x realtime",
+   "uplift": 0.9547215172966473
+  },
+  {
+   "test": "ai.whisper",
+   "metric": "encoder ms (cpu)",
+   "params": "",
+   "old": 3334.38,
+   "new": 1484.57,
+   "unit": "ms",
+   "uplift": 2.246024101254909
+  },
+  {
+   "test": "ai.whisper",
+   "metric": "transcribe 220s speech, x realtime (cpu)",
+   "params": "",
+   "old": 6.925,
+   "new": 12.64,
+   "unit": "x realtime",
+   "uplift": 1.8252707581227439
+  },
+  {
+   "test": "ai.stable-diffusion",
+   "metric": "SD1.5 512x512 20 steps (vulkan)",
+   "params": "",
+   "old": 10.328,
+   "new": 10.582999999999998,
+   "unit": "s",
+   "uplift": 0.9759047529056034
+  },
+  {
+   "test": "ai.stable-diffusion",
+   "metric": "SD1.5 512x512 20 steps (cpu)",
+   "params": "",
+   "old": 77.921,
+   "new": 64.681,
+   "unit": "s",
+   "uplift": 1.2046968970795136
+  },
+  {
+   "test": "ai.pytorch-cpu",
+   "metric": "matmul 4096 fp32 GFLOPS (cpu)",
+   "params": "",
+   "old": 1297.51,
+   "new": 2468.96,
+   "unit": "GFLOPS",
+   "uplift": 1.902844679424436
+  },
+  {
+   "test": "ai.pytorch-cpu",
+   "metric": "matmul 1024 bf16 GFLOPS (cpu)",
+   "params": "",
+   "old": 1.28,
+   "new": 1.26,
+   "unit": "GFLOPS",
+   "uplift": 0.984375
+  },
+  {
+   "test": "ai.pytorch-cpu",
+   "metric": "resnet50 inference bs32 fp32 img/s (cpu)",
+   "params": "",
+   "old": 40.905,
+   "new": 44.75,
+   "unit": "img/s",
+   "uplift": 1.0939982887177606
+  },
+  {
+   "test": "ai.pytorch-cpu",
+   "metric": "resnet50 training bs32 fp32 img/s (cpu)",
+   "params": "",
+   "old": 16.18,
+   "new": 20.63,
+   "unit": "img/s",
+   "uplift": 1.2750309023485784
+  },
+  {
+   "test": "ai.pytorch-cpu",
+   "metric": "bert-base-size encoder bs32 seq128 fp32 seq/s (cpu)",
+   "params": "",
+   "old": 48.01,
+   "new": 88.37,
+   "unit": "seq/s",
+   "uplift": 1.8406581962091233
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp32-scalar",
+   "params": "",
+   "old": 12940.07,
+   "new": 12887.83,
+   "unit": "GFLOPS",
+   "uplift": 0.9959629275575789
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp32-vec4",
+   "params": "",
+   "old": 10899.88,
+   "new": 10019.35,
+   "unit": "GFLOPS",
+   "uplift": 0.9192165418334882
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp16-scalar",
+   "params": "",
+   "old": 6075.44,
+   "new": 5621.08,
+   "unit": "GFLOPS",
+   "uplift": 0.9252136470774134
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp16-vec4",
+   "params": "",
+   "old": 21600.56,
+   "new": 19690.84,
+   "unit": "GFLOPS",
+   "uplift": 0.9115893291655401
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp64-scalar",
+   "params": "",
+   "old": 3189.7,
+   "new": 2943.3,
+   "unit": "GFLOPS",
+   "uplift": 0.9227513559268898
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "fp64-vec4",
+   "params": "",
+   "old": 3183.24,
+   "new": 2925.56,
+   "unit": "GFLOPS",
+   "uplift": 0.9190510297684121
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int32-scalar",
+   "params": "",
+   "old": 3753.91,
+   "new": 3468.86,
+   "unit": "GIOPS",
+   "uplift": 0.9240658406834474
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int32-vec4",
+   "params": "",
+   "old": 3480.7,
+   "new": 3195.11,
+   "unit": "GIOPS",
+   "uplift": 0.9179504122733934
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int16-scalar",
+   "params": "",
+   "old": 5627.78,
+   "new": 5307.96,
+   "unit": "GIOPS",
+   "uplift": 0.9431711971683329
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int16-vec4",
+   "params": "",
+   "old": 18666.28,
+   "new": 17532.36,
+   "unit": "GIOPS",
+   "uplift": 0.9392530273841387
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int64-scalar",
+   "params": "",
+   "old": 1149.13,
+   "new": 1089.16,
+   "unit": "GIOPS",
+   "uplift": 0.9478126930808525
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int64-vec4",
+   "params": "",
+   "old": 971.8,
+   "new": 923.03,
+   "unit": "GIOPS",
+   "uplift": 0.9498147767030253
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "int8-dotprod",
+   "params": "",
+   "old": 42645.65,
+   "new": 39281.69,
+   "unit": "GIOPS",
+   "uplift": 0.9211183321159369
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "copy-h2h",
+   "params": "",
+   "old": 22.42,
+   "new": 19.63,
+   "unit": "GBPS",
+   "uplift": 0.875557537912578
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "copy-h2d",
+   "params": "",
+   "old": 22.39,
+   "new": 20.46,
+   "unit": "GBPS",
+   "uplift": 0.913800803930326
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "copy-d2h",
+   "params": "",
+   "old": 4.46,
+   "new": 21.62,
+   "unit": "GBPS",
+   "uplift": 4.8475336322869955
+  },
+  {
+   "test": "gpu.vkpeak",
+   "metric": "copy-d2d",
+   "params": "",
+   "old": 386.6,
+   "new": 386.72,
+   "unit": "GBPS",
+   "uplift": 1.0003103983445423
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "seq read 1M QD32 MB/s",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 7022,
+   "new": 6568,
+   "unit": "MB/s",
+   "uplift": 0.9353460552549131
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "seq write 1M QD32 MB/s",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 5156,
+   "new": 5156,
+   "unit": "MB/s",
+   "uplift": 1.0
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand read 4K QD1 IOPS",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 17554,
+   "new": 22288,
+   "unit": "IOPS",
+   "uplift": 1.2696821237324827
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand read 4K QD1 p99 latency us",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 55,
+   "new": 43,
+   "unit": "us",
+   "uplift": 1.2790697674418605
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand read 4K QD32x4 IOPS",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 294309,
+   "new": 689922,
+   "unit": "IOPS",
+   "uplift": 2.3442096571970277
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand write 4K QD1 IOPS",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 35714,
+   "new": 52253,
+   "unit": "IOPS",
+   "uplift": 1.463095704765638
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand write 4K QD1 p99 latency us",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 24,
+   "new": 17,
+   "unit": "us",
+   "uplift": 1.411764705882353
+  },
+  {
+   "test": "disk.fio-models",
+   "metric": "rand write 4K QD32x4 IOPS",
+   "params": "Samsung SSD 980 PRO with Heatsink 1TB",
+   "old": 230041,
+   "new": 441613,
+   "unit": "IOPS",
+   "uplift": 1.9197143117965927
+  },
+  {
+   "test": "disk.model-load",
+   "metric": "cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s",
+   "params": "",
+   "old": 6.9725,
+   "new": 8.4495,
+   "unit": "s",
+   "uplift": 0.8251967572045683
+  },
+  {
+   "test": "disk.model-load",
+   "metric": "cold read GB/s",
+   "params": "",
+   "old": 2.85,
+   "new": 2.3499999999999996,
+   "unit": "GB/s",
+   "uplift": 0.8245614035087718
+  },
+  {
+   "test": "cpu.sysbench",
+   "metric": "events/s t=all",
+   "params": "",
+   "old": 35297.44,
+   "new": 50803.46,
+   "unit": "events/s",
+   "uplift": 1.43929588094774
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=cores",
+   "params": "",
+   "old": 98180,
+   "new": 239124,
+   "unit": "MIPS",
+   "uplift": 2.4355673253208394
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=cores",
+   "params": "",
+   "old": 106571,
+   "new": 233184,
+   "unit": "MIPS",
+   "uplift": 2.1880624184815756
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=cores",
+   "params": "",
+   "old": 89788,
+   "new": 245065,
+   "unit": "MIPS",
+   "uplift": 2.7293736356751457
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "total MIPS t=all",
+   "params": "",
+   "old": 133000,
+   "new": 288758,
+   "unit": "MIPS",
+   "uplift": 2.1711127819548874
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "compress MIPS t=all",
+   "params": "",
+   "old": 128057,
+   "new": 211685,
+   "unit": "MIPS",
+   "uplift": 1.65305293736383
+  },
+  {
+   "test": "cpu.7zip",
+   "metric": "decompress MIPS t=all",
+   "params": "",
+   "old": 137943,
+   "new": 365831,
+   "unit": "MIPS",
+   "uplift": 2.6520446851235655
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "sha256 MB/s t=all",
+   "params": "",
+   "old": 64209.9,
+   "new": 195397.7,
+   "unit": "MB/s",
+   "uplift": 3.043108617207004
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "aes-256-gcm MB/s t=all",
+   "params": "",
+   "old": 77921.9,
+   "new": 226951.0,
+   "unit": "MB/s",
+   "uplift": 2.912544483643238
+  },
+  {
+   "test": "cpu.openssl",
+   "metric": "rsa4096 sign/s t=all",
+   "params": "",
+   "old": 4877.38044,
+   "new": 15040.613178,
+   "unit": "sign/s",
+   "uplift": 3.083748205214847
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "cpu bogo-ops/s t=all",
+   "params": "",
+   "old": 47431.06,
+   "new": 137935.1,
+   "unit": "bogo-ops/s",
+   "uplift": 2.9081175921432076
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "matrix bogo-ops/s t=all",
+   "params": "",
+   "old": 79650.98,
+   "new": 306650.84,
+   "unit": "bogo-ops/s",
+   "uplift": 3.8499317899164587
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "vecmath bogo-ops/s t=all",
+   "params": "",
+   "old": 133800.87,
+   "new": 384296.39,
+   "unit": "bogo-ops/s",
+   "uplift": 2.8721516534234794
+  },
+  {
+   "test": "cpu.stress-ng",
+   "metric": "cache bogo-ops/s t=all",
+   "params": "",
+   "old": 2166093.87,
+   "new": 1013275.34,
+   "unit": "bogo-ops/s",
+   "uplift": 0.46778920989236716
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "copy GB/s t=cores",
+   "params": "",
+   "old": 27.85,
+   "new": 52.3,
+   "unit": "GB/s",
+   "uplift": 1.8779174147217232
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "scale GB/s t=cores",
+   "params": "",
+   "old": 28.1,
+   "new": 51.8,
+   "unit": "GB/s",
+   "uplift": 1.8434163701067614
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "add GB/s t=cores",
+   "params": "",
+   "old": 31.6,
+   "new": 58.1,
+   "unit": "GB/s",
+   "uplift": 1.8386075949367089
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "triad GB/s t=cores",
+   "params": "",
+   "old": 31.7,
+   "new": 58.6,
+   "unit": "GB/s",
+   "uplift": 1.8485804416403786
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "copy GB/s t=all",
+   "params": "",
+   "old": 26.8,
+   "new": 50.849999999999994,
+   "unit": "GB/s",
+   "uplift": 1.8973880597014923
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "scale GB/s t=all",
+   "params": "",
+   "old": 27.0,
+   "new": 50.4,
+   "unit": "GB/s",
+   "uplift": 1.8666666666666667
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "add GB/s t=all",
+   "params": "",
+   "old": 30.6,
+   "new": 56.0,
+   "unit": "GB/s",
+   "uplift": 1.8300653594771241
+  },
+  {
+   "test": "mem.bandwidth",
+   "metric": "triad GB/s t=all",
+   "params": "",
+   "old": 30.6,
+   "new": 56.4,
+   "unit": "GB/s",
+   "uplift": 1.8431372549019607
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=cores",
+   "params": "",
+   "old": 9.347,
+   "new": 6.148,
+   "unit": "s",
+   "uplift": 1.5203318152244631
+  },
+  {
+   "test": "real.poker_evolve",
+   "metric": "generation (2000 bots x 100 plays) t=all",
+   "params": "",
+   "old": 8.436,
+   "new": 5.741,
+   "unit": "s",
+   "uplift": 1.4694304128200664
+  },
+  {
+   "test": "ai.llama-8b-gpu",
+   "metric": "pp512",
+   "params": "t=cores ngl=99",
+   "old": 499.169859,
+   "new": 535.66232,
+   "unit": "t/s",
+   "uplift": 1.0731062990724367
+  },
+  {
+   "test": "ai.llama-8b-gpu",
+   "metric": "tg128",
+   "params": "t=cores ngl=99",
+   "old": 60.671095,
+   "new": 67.207431,
+   "unit": "t/s",
+   "uplift": 1.1077339382122573
+  },
+  {
+   "test": "ai.llama-8b-gpu",
+   "metric": "pp512 @ depth 8192",
+   "params": "t=cores ngl=99",
+   "old": 262.547414,
+   "new": 276.371394,
+   "unit": "t/s",
+   "uplift": 1.0526532704679392
+  },
+  {
+   "test": "ai.llama-8b-gpu",
+   "metric": "tg128 @ depth 8192",
+   "params": "t=cores ngl=99",
+   "old": 47.683639,
+   "new": 52.559125,
+   "unit": "t/s",
+   "uplift": 1.1022465168818176
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=cores ngl=0",
+   "old": 10.216307,
+   "new": 16.661677,
+   "unit": "t/s",
+   "uplift": 1.6308903990453694
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "tg128",
+   "params": "t=all ngl=0",
+   "old": 9.578935,
+   "new": 14.585246,
+   "unit": "t/s",
+   "uplift": 1.5226375374715457
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "pp512",
+   "params": "t=cores ngl=0",
+   "old": 113.588517,
+   "new": 273.266397,
+   "unit": "t/s",
+   "uplift": 2.4057572386476354
+  },
+  {
+   "test": "ai.llama-8b-cpu",
+   "metric": "pp512",
+   "params": "t=all ngl=0",
+   "old": 110.544797,
+   "new": 258.116089,
+   "unit": "t/s",
+   "uplift": 2.3349456148533156
+  },
+  {
+   "test": "ai.llama-32b-cpu",
+   "metric": "pp512",
+   "params": "t=cores ngl=0",
+   "old": 25.824309,
+   "new": 59.323814,
+   "unit": "t/s",
+   "uplift": 2.297208184737876
+  },
+  {
+   "test": "ai.llama-32b-cpu",
+   "metric": "tg64",
+   "params": "t=cores ngl=0",
+   "old": 2.474161,
+   "new": 4.155671,
+   "unit": "t/s",
+   "uplift": 1.6796283669494425
+  },
+  {
+   "test": "ai.llama-32b-cpu",
+   "metric": "pp512",
+   "params": "t=all ngl=0",
+   "old": 24.994867,
+   "new": 52.954391,
+   "unit": "t/s",
+   "uplift": 2.1186106331351953
+  },
+  {
+   "test": "ai.llama-32b-cpu",
+   "metric": "tg64",
+   "params": "t=all ngl=0",
+   "old": 2.322383,
+   "new": 3.698465,
+   "unit": "t/s",
+   "uplift": 1.5925301726717773
+  },
+  {
+   "test": "ai.llama-32b-split",
+   "metric": "pp512",
+   "params": "t=cores ngl=44",
+   "old": 87.954492,
+   "new": 89.867701,
+   "unit": "t/s",
+   "uplift": 1.021752260248402
+  },
+  {
+   "test": "ai.llama-32b-split",
+   "metric": "tg64",
+   "params": "t=cores ngl=44",
+   "old": 6.081458,
+   "new": 8.765249,
+   "unit": "t/s",
+   "uplift": 1.4413071668011193
+  },
+  {
+   "test": "ai.llama-prod",
+   "metric": "pp4096",
+   "params": "t=cores ngl=99",
+   "old": 253.646947,
+   "new": 245.721973,
+   "unit": "t/s",
+   "uplift": 0.9687558865039285
+  },
+  {
+   "test": "ai.llama-prod",
+   "metric": "tg128",
+   "params": "t=cores ngl=99",
+   "old": 12.300204,
+   "new": 14.029781,
+   "unit": "t/s",
+   "uplift": 1.1406136841307672
+  },
+  {
+   "test": "ai.llama-prod",
+   "metric": "pp4096 @ depth 32768",
+   "params": "t=cores ngl=99",
+   "old": 153.594208,
+   "new": 153.176366,
+   "unit": "t/s",
+   "uplift": 0.9972795718963569
+  },
+  {
+   "test": "ai.llama-prod",
+   "metric": "tg128 @ depth 32768",
+   "params": "t=cores ngl=99",
+   "old": 11.405506,
+   "new": 13.264711,
+   "unit": "t/s",
+   "uplift": 1.163009427201213
+  }
+ ]
+}

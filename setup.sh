@@ -16,7 +16,14 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
     build-essential cmake ninja-build git curl jq bc time zstd unzip xz-utils \
     sysbench fio stress-ng 7zip ffmpeg lm-sensors hwloc numactl nvme-cli pciutils dmidecode \
     flex bison libelf-dev libssl-dev python3-venv python3-pip \
-    libvulkan-dev glslc glslang-tools vulkan-tools mesa-vulkan-drivers > /dev/null
+    libvulkan-dev spirv-headers glslc glslang-tools vulkan-tools mesa-vulkan-drivers \
+    libsm6 libice6 libxi6 libxxf86vm1 libxrender1 libxkbcommon0 libgl1 > /dev/null
+
+# Vulkan needs /dev/dri/renderD*; without these groups llama.cpp/whisper/sd see no GPU (only llvmpipe).
+if ! id -nG | grep -qw render; then
+    sudo usermod -aG render,video "$USER"
+    log "added $USER to render,video: log out and back in (new ssh session) before ./bench.sh run"
+fi
 
 clone() {  # clone DIR URL REF
     local dir=$1 url=$2 ref=$3

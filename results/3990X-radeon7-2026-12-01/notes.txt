@@ -1,0 +1,7 @@
+2026-12-02T04:43:09+00:00 Threadripper 3990X, MSI TRX40 PRO 10G (no 10G card fitted), 4 x 32 GB G.Skill F4-4000C18 at DDR4-3600 (quad channel), 1 NUMA node (NPS1), one 980 PRO 1 TB, same Radeon VII. Memory checked first: stress-ng --vm 64 x 10 min with --verify, 0 failures.
+2026-12-02T04:43:09+00:00 GPU capped at 200 W for the whole run (owner: the GPU always stays at 200 W). The baseline ran ai.llama-8b and ai.llama-32b at 250 W, so the GPU lines of those two tests are not like-for-like; everything else in the baseline ran at 200 W.
+2026-12-02T04:46:49+00:00 GPU power cap 200 W (normally 200 W) for: inventory idle cpu mem real ai gpu disk
+2026-12-02T05:09:44+00:00 Run stopped at ai.llama-8b-cpu: user ubuntu was not in the render/video groups, so Vulkan saw no GPU (ai.llama-8b-gpu failed) and Blender lacked libSM/libICE. Fixed both (setup.sh now handles them), removed the partial ai.* and real.blender entries, and reran real_blender ai gpu disk into this label. inventory/idle/cpu/mem/real results are from the first pass.
+2026-12-02T05:13:00+00:00 GPU power cap 200 W (normally 200 W) for: real_blender ai gpu disk
+2026-12-02T05:41:59+00:00 GPU power cap 200 W (normally 200 W) for: inventory
+2026-12-02T05:42:49+00:00 inventory rerun after the GPU group fix so system.json names the GPU.

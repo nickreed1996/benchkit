@@ -1,0 +1,14 @@
+# sha256 of the test inputs, as fetched on compute-machine-01 on 2026-12-01 (fetch.sh). The 5950X baseline's own
+# copies were not recorded. The production model is the NAS copy: network-archive-18TB/ai-models/Qwen3.8-Flash-Next-UD-IQ4_XS.
+7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c  Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
+2e5f6daea180dbc59f65a40641e94d3973b5dbaa32b3c0acf54647fa874e519e  Qwen2.5-32B-Instruct-Q4_K_M.gguf
+1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69  ggml-large-v3-turbo.bin
+d0555243938c62faeefb4ac93f6c7a053ad373a4290c5256bce229aeb193bf94  sd-v1-5-Q8_0.gguf
+52f9e32d5082ab94253447fd66670d0c3bb765cfcb99b0bf61d1b8eae25952ef  linux-6.6.60.tar.xz
+cd28ab8164d88237c0c45a188ef7e4974bcb8c651de15fcbc3635166e584e4b3  blender-4.2.5-linux-x64.tar.xz
+08170de260488c14855a13db81c8d5ad844bc6162c3db13e1d9ba8094f55fe2b  BMW27.blend.zip
+e320fef389ec749117d0c1583945039266a40f25483881c2ff0d33207e62b362  bbb_1080p.mp4.zip
+0f0ecc58d45f12b2f4272a53e2d8e69135518e16e956b118f10c20d8dcfdf5e6  classroom.zip
+5ce89370720f8bf90890f439361282104c1aa1482d4013bb9a50923e758e71a4  Qwen3.8-Flash-Next-UD-IQ4_XS-00001-of-00003.gguf
+577a38a2392b40ca2193cea502e1d92f60b8cd370675d308e0ec21885d9daaa7  Qwen3.8-Flash-Next-UD-IQ4_XS-00002-of-00003.gguf
+d4634e6d84f0ebb0940be15c90d3790bf6464e3dea3a1cddc567dc0e83ad8833  Qwen3.8-Flash-Next-UD-IQ4_XS-00003-of-00003.gguf

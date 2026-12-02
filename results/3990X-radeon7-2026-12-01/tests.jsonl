@@ -1,0 +1,27 @@
+{"test":"inventory","start":1796186809.724475415,"end":1796186811.480363834,"status":"ok"}
+{"test":"idle","start":1796186814.494584498,"end":1796186874.504991628,"status":"ok"}
+{"test":"cpu.sysbench","start":1796186877.522251473,"end":1796186937.657388697,"status":"ok"}
+{"test":"cpu.7zip","start":1796186941.679309765,"end":1796187160.908651007,"status":"ok"}
+{"test":"cpu.openssl","start":1796187169.984332409,"end":1796187210.169684398,"status":"ok"}
+{"test":"cpu.stress-ng","start":1796187219.250049284,"end":1796187340.546273880,"status":"ok"}
+{"test":"mem.bandwidth","start":1796187346.593204789,"end":1796187377.879382350,"status":"ok"}
+{"test":"mem.latency","start":1796187383.922991470,"end":1796187403.637494906,"status":"ok"}
+{"test":"real.kernel_build","start":1796187419.988982871,"end":1796187499.463837036,"status":"ok"}
+{"test":"real.ffmpeg","start":1796187510.580135394,"end":1796187581.093576865,"status":"ok"}
+{"test":"real.poker_evolve","start":1796187601.413707712,"end":1796187877.278399837,"status":"ok"}
+{"test":"real.blender-BMW27","start":1796188383.458335423,"end":1796188394.987677133,"status":"ok"}
+{"test":"real.blender-classroom","start":1796188399.019209616,"end":1796188472.356409181,"status":"ok"}
+{"test":"ai.llama-8b-gpu","start":1796188484.490178209,"end":1796188537.330042965,"status":"ok"}
+{"test":"ai.llama-8b-cpu","start":1796188541.359575322,"end":1796188849.151560562,"status":"ok"}
+{"test":"ai.llama-32b-cpu","start":1796188857.213375710,"end":1796189003.385711760,"status":"ok"}
+{"test":"ai.llama-32b-split","start":1796189015.494143882,"end":1796189056.567399544,"status":"ok"}
+{"test":"ai.llama-prod","start":1796189069.704725853,"end":1796189436.262658314,"status":"ok"}
+{"test":"ai.llama-prod-parallel","start":1796189441.303511782,"end":1796189551.634165288,"status":"ok"}
+{"test":"ai.whisper","start":1796189557.739392811,"end":1796189623.061937601,"status":"ok"}
+{"test":"ai.stable-diffusion","start":1796189631.138562218,"end":1796189717.047321310,"status":"ok"}
+{"test":"ai.pytorch-cpu","start":1796189733.225279218,"end":1796189779.150423632,"status":"ok"}
+{"test":"gpu.vkpeak","start":1796189788.233383373,"end":1796189872.609377928,"status":"ok"}
+{"test":"disk.fio-models","start":1796189875.665937742,"end":1796190027.222251939,"status":"ok"}
+{"test":"disk.kv-cache","start":1796190027,"end":1796190027,"status":"skip","reason":"no directory /srv/kv-cache"}
+{"test":"disk.model-load","start":1796190027.234894122,"end":1796190066.428579805,"status":"ok"}
+{"test":"inventory","start":1796190119.112080824,"end":1796190121.311822745,"status":"ok"}

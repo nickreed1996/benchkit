@@ -1,0 +1,7 @@
+### 2026-12-02T05:04:48+00:00 ai.llama-8b-gpu
+ggml_vulkan: No devices found.
+error: invalid device: Vulkan0
+error: invalid parameter for argument: -dev
+### 2026-12-02T05:14:44+00:00 ai.llama-8b-gpu
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon VII (RADV VEGA20) (radv) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none

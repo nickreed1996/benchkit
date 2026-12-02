@@ -1,0 +1,236 @@
+[04:46:49] NOTE GPU power cap 200 W (normally 200 W) for: inventory idle cpu mem real ai gpu disk
+[04:46:49] benchkit run on compute-machine-01: inventory idle cpu mem real ai gpu disk  ->  /home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01
+[04:46:49] threads 128, cores 64, thread list: 1 2 4 8 16 32 64 128 
+[04:46:49] == inventory
+[04:46:51]   AMD Ryzen Threadripper 3990X 64-Core Processor | 126 GB: 4 x 32 GB Unknown F4-4000C18-32GTZR @ 1800 MT/s | 
+[04:46:54] == idle
+[04:47:57] == cpu.sysbench
+[04:48:07]   cpu.sysbench  events/s t=1 = 820.89 events/s 
+[04:48:17]   cpu.sysbench  events/s t=1 = 820.72 events/s 
+[04:48:27]   cpu.sysbench  events/s t=1 = 820.88 events/s 
+[04:48:37]   cpu.sysbench  events/s t=128 = 51153.11 events/s 
+[04:48:47]   cpu.sysbench  events/s t=128 = 50803.46 events/s 
+[04:48:57]   cpu.sysbench  events/s t=128 = 50409.27 events/s 
+[04:49:01] == cpu.7zip
+[04:49:29]   cpu.7zip  total MIPS t=1 = 5474 MIPS 
+[04:49:29]   cpu.7zip  compress MIPS t=1 = 6081 MIPS 
+[04:49:29]   cpu.7zip  decompress MIPS t=1 = 4867 MIPS 
+[04:49:49]   cpu.7zip  total MIPS t=2 = 12311 MIPS 
+[04:49:49]   cpu.7zip  compress MIPS t=2 = 14940 MIPS 
+[04:49:49]   cpu.7zip  decompress MIPS t=2 = 9681 MIPS 
+[04:50:10]   cpu.7zip  total MIPS t=4 = 24137 MIPS 
+[04:50:10]   cpu.7zip  compress MIPS t=4 = 29078 MIPS 
+[04:50:10]   cpu.7zip  decompress MIPS t=4 = 19196 MIPS 
+[04:50:31]   cpu.7zip  total MIPS t=8 = 46852 MIPS 
+[04:50:31]   cpu.7zip  compress MIPS t=8 = 55635 MIPS 
+[04:50:31]   cpu.7zip  decompress MIPS t=8 = 38068 MIPS 
+[04:50:52]   cpu.7zip  total MIPS t=16 = 89392 MIPS 
+[04:50:52]   cpu.7zip  compress MIPS t=16 = 103981 MIPS 
+[04:50:52]   cpu.7zip  decompress MIPS t=16 = 74802 MIPS 
+[04:51:16]   cpu.7zip  total MIPS t=32 = 157239 MIPS 
+[04:51:16]   cpu.7zip  compress MIPS t=32 = 170559 MIPS 
+[04:51:16]   cpu.7zip  decompress MIPS t=32 = 143920 MIPS 
+[04:51:47]   cpu.7zip  total MIPS t=64 = 239124 MIPS 
+[04:51:47]   cpu.7zip  compress MIPS t=64 = 233184 MIPS 
+[04:51:47]   cpu.7zip  decompress MIPS t=64 = 245065 MIPS 
+[04:52:40]   cpu.7zip  total MIPS t=128 = 288758 MIPS 
+[04:52:40]   cpu.7zip  compress MIPS t=128 = 211685 MIPS 
+[04:52:40]   cpu.7zip  decompress MIPS t=128 = 365831 MIPS 
+[04:52:49] == cpu.openssl
+[04:52:55]   cpu.openssl  sha256 MB/s t=1 = 2050.9 MB/s 
+[04:53:00]   cpu.openssl  aes-256-gcm MB/s t=1 = 4516.1 MB/s 
+[04:53:10]   cpu.openssl  rsa4096 sign/s t=1 = 294.800000 sign/s 
+[04:53:15]   cpu.openssl  sha256 MB/s t=128 = 195397.7 MB/s 
+[04:53:20]   cpu.openssl  aes-256-gcm MB/s t=128 = 226951.0 MB/s 
+[04:53:30]   cpu.openssl  rsa4096 sign/s t=128 = 15040.613178 sign/s 
+[04:53:39] == cpu.stress-ng
+[04:53:54]   cpu.stress-ng  cpu bogo-ops/s t=1 = 1716.31 bogo-ops/s 
+[04:54:09]   cpu.stress-ng  cpu bogo-ops/s t=128 = 137935.10 bogo-ops/s 
+[04:54:24]   cpu.stress-ng  matrix bogo-ops/s t=1 = 3545.43 bogo-ops/s 
+[04:54:39]   cpu.stress-ng  matrix bogo-ops/s t=128 = 306650.84 bogo-ops/s 
+[04:54:54]   cpu.stress-ng  vecmath bogo-ops/s t=1 = 5150.70 bogo-ops/s 
+[04:55:10]   cpu.stress-ng  vecmath bogo-ops/s t=128 = 384296.39 bogo-ops/s 
+[04:55:25]   cpu.stress-ng  cache bogo-ops/s t=1 = 612162.28 bogo-ops/s 
+[04:55:40]   cpu.stress-ng  cache bogo-ops/s t=128 = 1013275.34 bogo-ops/s 
+[04:55:46] == mem.bandwidth
+[04:55:54]   mem.bandwidth  copy GB/s t=1 = 26.5 GB/s 
+[04:55:54]   mem.bandwidth  scale GB/s t=1 = 26.0 GB/s 
+[04:55:54]   mem.bandwidth  add GB/s t=1 = 29.4 GB/s 
+[04:55:54]   mem.bandwidth  triad GB/s t=1 = 29.5 GB/s 
+[04:56:03]   mem.bandwidth  copy GB/s t=1 = 26.5 GB/s 
+[04:56:03]   mem.bandwidth  scale GB/s t=1 = 26.0 GB/s 
+[04:56:03]   mem.bandwidth  add GB/s t=1 = 29.4 GB/s 
+[04:56:03]   mem.bandwidth  triad GB/s t=1 = 29.5 GB/s 
+[04:56:06]   mem.bandwidth  copy GB/s t=64 = 52.3 GB/s 
+[04:56:06]   mem.bandwidth  scale GB/s t=64 = 51.8 GB/s 
+[04:56:06]   mem.bandwidth  add GB/s t=64 = 58.1 GB/s 
+[04:56:06]   mem.bandwidth  triad GB/s t=64 = 58.6 GB/s 
+[04:56:10]   mem.bandwidth  copy GB/s t=64 = 52.3 GB/s 
+[04:56:10]   mem.bandwidth  scale GB/s t=64 = 51.8 GB/s 
+[04:56:10]   mem.bandwidth  add GB/s t=64 = 58.1 GB/s 
+[04:56:10]   mem.bandwidth  triad GB/s t=64 = 58.6 GB/s 
+[04:56:14]   mem.bandwidth  copy GB/s t=128 = 50.9 GB/s 
+[04:56:14]   mem.bandwidth  scale GB/s t=128 = 50.4 GB/s 
+[04:56:14]   mem.bandwidth  add GB/s t=128 = 56.0 GB/s 
+[04:56:14]   mem.bandwidth  triad GB/s t=128 = 56.4 GB/s 
+[04:56:17]   mem.bandwidth  copy GB/s t=128 = 50.8 GB/s 
+[04:56:17]   mem.bandwidth  scale GB/s t=128 = 50.4 GB/s 
+[04:56:17]   mem.bandwidth  add GB/s t=128 = 56.0 GB/s 
+[04:56:17]   mem.bandwidth  triad GB/s t=128 = 56.4 GB/s 
+[04:56:23] == mem.latency
+[04:56:43]   mem.latency  latency ns @ 16 KiB = 0.97 ns 
+[04:56:43]   mem.latency  latency ns @ 32 KiB = 0.93 ns 
+[04:56:43]   mem.latency  latency ns @ 64 KiB = 2.26 ns 
+[04:56:43]   mem.latency  latency ns @ 128 KiB = 2.59 ns 
+[04:56:43]   mem.latency  latency ns @ 256 KiB = 2.75 ns 
+[04:56:43]   mem.latency  latency ns @ 512 KiB = 2.87 ns 
+[04:56:43]   mem.latency  latency ns @ 1024 KiB = 7.31 ns 
+[04:56:43]   mem.latency  latency ns @ 2048 KiB = 8.22 ns 
+[04:56:43]   mem.latency  latency ns @ 4096 KiB = 8.65 ns 
+[04:56:43]   mem.latency  latency ns @ 8192 KiB = 8.85 ns 
+[04:56:43]   mem.latency  latency ns @ 16384 KiB = 9.70 ns 
+[04:56:43]   mem.latency  latency ns @ 32768 KiB = 65.55 ns 
+[04:56:43]   mem.latency  latency ns @ 65536 KiB = 75.71 ns 
+[04:56:43]   mem.latency  latency ns @ 131072 KiB = 80.57 ns 
+[04:56:43]   mem.latency  latency ns @ 262144 KiB = 83.83 ns 
+[04:56:43]   mem.latency  latency ns @ 524288 KiB = 85.42 ns 
+[04:56:43]   mem.latency  latency ns @ 1048576 KiB = 86.20 ns 
+[04:56:43]   mem.latency  latency ns @ 2097152 KiB = 86.60 ns 
+[04:56:59] == real.kernel_build
+[04:57:39]   real.kernel_build  linux 6.6.60 defconfig vmlinux -j128 = 35.793 s 
+[04:58:19]   real.kernel_build  linux 6.6.60 defconfig vmlinux -j128 = 35.958 s 
+[04:58:30] == real.ffmpeg
+[04:58:40]   real.ffmpeg  x264-medium 1080p fps = 183.94 fps 
+[04:58:49]   real.ffmpeg  x264-medium 1080p fps = 189.93 fps 
+[04:59:00]   real.ffmpeg  x265-medium 1080p fps = 56.49 fps 
+[04:59:11]   real.ffmpeg  x265-medium 1080p fps = 56.74 fps 
+[04:59:26]   real.ffmpeg  svt-av1-p8 1080p fps = 59.91 fps 
+[04:59:41]   real.ffmpeg  svt-av1-p8 1080p fps = 60.37 fps 
+[04:59:53] == real.blender-BMW27
+[04:59:53] WARN real.blender-BMW27/BMW27 CPU render: no number parsed (got 'FAIL')
+[04:59:56] == real.blender-classroom
+[04:59:56] WARN real.blender-classroom/classroom CPU render: no number parsed (got 'FAIL')
+[05:00:01] == real.poker_evolve
+[05:02:07]   real.poker_evolve  generation (2000 bots x 100 plays) t=1 = 126.488 s 
+[05:03:13]   real.poker_evolve  generation (2000 bots x 100 plays) t=2 = 65.108 s 
+[05:03:47]   real.poker_evolve  generation (2000 bots x 100 plays) t=4 = 34.218 s 
+[05:04:06]   real.poker_evolve  generation (2000 bots x 100 plays) t=8 = 18.970 s 
+[05:04:17]   real.poker_evolve  generation (2000 bots x 100 plays) t=16 = 11.308 s 
+[05:04:25]   real.poker_evolve  generation (2000 bots x 100 plays) t=32 = 7.690 s 
+[05:04:31]   real.poker_evolve  generation (2000 bots x 100 plays) t=64 = 6.148 s 
+[05:04:37]   real.poker_evolve  generation (2000 bots x 100 plays) t=128 = 5.741 s 
+[05:04:48] == ai.llama-8b-gpu
+[05:04:54] == ai.llama-8b-cpu
+[05:08:56]   ai.llama-8b-cpu  tg128 = 2.938463 t/s (t=1 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 5.672117 t/s (t=2 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 10.314424 t/s (t=4 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 15.732240 t/s (t=8 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 17.767798 t/s (t=16 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 17.897684 t/s (t=32 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 16.662414 t/s (t=64 ngl=0)
+[05:08:56]   ai.llama-8b-cpu  tg128 = 14.618114 t/s (t=128 ngl=0)
+[05:13:00] NOTE GPU power cap 200 W (normally 200 W) for: real_blender ai gpu disk
+[05:13:00] benchkit run on compute-machine-01: real_blender ai gpu disk  ->  /home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01
+[05:13:00] threads 128, cores 64, thread list: 1 2 4 8 16 32 64 128 
+[05:13:03] == real.blender-BMW27
+[05:13:14]   real.blender-BMW27  BMW27 CPU render = 11.507 s 
+[05:13:19] == real.blender-classroom
+[05:14:32]   real.blender-classroom  classroom CPU render = 73.316 s 
+[05:14:44] == ai.llama-8b-gpu
+[05:15:37]   ai.llama-8b-gpu  pp512 = 535.662320 t/s (t=64 ngl=99)
+[05:15:37]   ai.llama-8b-gpu  tg128 = 67.207431 t/s (t=64 ngl=99)
+[05:15:37]   ai.llama-8b-gpu  pp512 @ depth 8192 = 276.371394 t/s (t=64 ngl=99)
+[05:15:37]   ai.llama-8b-gpu  tg128 @ depth 8192 = 52.559125 t/s (t=64 ngl=99)
+[05:15:41] == ai.llama-8b-cpu
+[05:19:43]   ai.llama-8b-cpu  tg128 = 2.909531 t/s (t=1 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 5.649276 t/s (t=2 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 10.271539 t/s (t=4 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 15.678745 t/s (t=8 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 17.734586 t/s (t=16 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 17.875802 t/s (t=32 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 16.661677 t/s (t=64 ngl=0)
+[05:19:43]   ai.llama-8b-cpu  tg128 = 14.585246 t/s (t=128 ngl=0)
+[05:20:49]   ai.llama-8b-cpu  pp512 = 56.976548 t/s (t=8 ngl=0)
+[05:20:49]   ai.llama-8b-cpu  pp512 = 107.589029 t/s (t=16 ngl=0)
+[05:20:49]   ai.llama-8b-cpu  pp512 = 185.608389 t/s (t=32 ngl=0)
+[05:20:49]   ai.llama-8b-cpu  pp512 = 273.266397 t/s (t=64 ngl=0)
+[05:20:49]   ai.llama-8b-cpu  pp512 = 258.116089 t/s (t=128 ngl=0)
+[05:20:57] == ai.llama-32b-cpu
+[05:23:23]   ai.llama-32b-cpu  pp512 = 59.323814 t/s (t=64 ngl=0)
+[05:23:23]   ai.llama-32b-cpu  tg64 = 4.155671 t/s (t=64 ngl=0)
+[05:23:23]   ai.llama-32b-cpu  pp512 = 52.954391 t/s (t=128 ngl=0)
+[05:23:23]   ai.llama-32b-cpu  tg64 = 3.698465 t/s (t=128 ngl=0)
+[05:23:35] == ai.llama-32b-split
+[05:24:16]   ai.llama-32b-split  pp512 = 89.867701 t/s (t=64 ngl=44)
+[05:24:16]   ai.llama-32b-split  tg64 = 8.765249 t/s (t=64 ngl=44)
+[05:24:16]   full offload skipped: the model does not fit in VRAM
+[05:24:29] == ai.llama-prod
+[05:30:36]   ai.llama-prod  pp4096 = 245.721973 t/s (t=64 ngl=99)
+[05:30:36]   ai.llama-prod  tg128 = 14.029781 t/s (t=64 ngl=99)
+[05:30:36]   ai.llama-prod  pp4096 @ depth 32768 = 153.176366 t/s (t=64 ngl=99)
+[05:30:36]   ai.llama-prod  tg128 @ depth 32768 = 13.264711 t/s (t=64 ngl=99)
+[05:30:41] == ai.llama-prod-parallel
+[05:32:31]   ai.llama-prod-parallel  prompt t/s, 1 parallel x 2048 = 194.062698 t/s 
+[05:32:31]   ai.llama-prod-parallel  generation t/s total, 1 parallel x 128 = 13.946373 t/s 
+[05:32:31]   ai.llama-prod-parallel  prompt t/s, 2 parallel x 2048 = 269.429443 t/s 
+[05:32:31]   ai.llama-prod-parallel  generation t/s total, 2 parallel x 128 = 21.571993 t/s 
+[05:32:31]   ai.llama-prod-parallel  prompt t/s, 4 parallel x 2048 = 266.373993 t/s 
+[05:32:31]   ai.llama-prod-parallel  generation t/s total, 4 parallel x 128 = 26.400370 t/s 
+[05:32:37] == ai.whisper
+[05:32:42]   ai.whisper  encoder ms (gpu) = 330.84 ms 
+[05:32:49]   ai.whisper  transcribe 220s speech, x realtime (gpu) = 35.62 x realtime 
+[05:32:55]   ai.whisper  transcribe 220s speech, x realtime (gpu) = 35.86 x realtime 
+[05:33:08]   ai.whisper  encoder ms (cpu) = 1484.57 ms 
+[05:33:25]   ai.whisper  transcribe 220s speech, x realtime (cpu) = 12.68 x realtime 
+[05:33:43]   ai.whisper  transcribe 220s speech, x realtime (cpu) = 12.60 x realtime 
+[05:33:51] == ai.stable-diffusion
+[05:34:01]   ai.stable-diffusion  SD1.5 512x512 20 steps (vulkan) = 10.729 s 
+[05:34:12]   ai.stable-diffusion  SD1.5 512x512 20 steps (vulkan) = 10.437 s 
+[05:35:17]   ai.stable-diffusion  SD1.5 512x512 20 steps (cpu) = 64.681 s 
+[05:35:33] == ai.pytorch-cpu
+[05:35:35]   ai.pytorch-cpu  matmul 4096 fp32 GFLOPS (cpu) = 2468.96 GFLOPS 
+[05:35:54]   ai.pytorch-cpu  matmul 1024 bf16 GFLOPS (cpu) = 1.26 GFLOPS 
+[05:36:02]   ai.pytorch-cpu  resnet50 inference bs32 fp32 img/s (cpu) = 44.75 img/s 
+[05:36:14]   ai.pytorch-cpu  resnet50 training bs32 fp32 img/s (cpu) = 20.63 img/s 
+[05:36:18]   ai.pytorch-cpu  bert-base-size encoder bs32 seq128 fp32 seq/s (cpu) = 88.37 seq/s 
+[05:36:28] == gpu.vkpeak
+[05:37:52]   gpu.vkpeak  fp32-scalar = 12887.83 GFLOPS 
+[05:37:52]   gpu.vkpeak  fp32-vec4 = 10019.35 GFLOPS 
+[05:37:52]   gpu.vkpeak  fp16-scalar = 5621.08 GFLOPS 
+[05:37:52]   gpu.vkpeak  fp16-vec4 = 19690.84 GFLOPS 
+[05:37:52]   gpu.vkpeak  fp64-scalar = 2943.30 GFLOPS 
+[05:37:52]   gpu.vkpeak  fp64-vec4 = 2925.56 GFLOPS 
+[05:37:52]   gpu.vkpeak  int32-scalar = 3468.86 GIOPS 
+[05:37:52]   gpu.vkpeak  int32-vec4 = 3195.11 GIOPS 
+[05:37:52]   gpu.vkpeak  int16-scalar = 5307.96 GIOPS 
+[05:37:52]   gpu.vkpeak  int16-vec4 = 17532.36 GIOPS 
+[05:37:52]   gpu.vkpeak  int64-scalar = 1089.16 GIOPS 
+[05:37:52]   gpu.vkpeak  int64-vec4 = 923.03 GIOPS 
+[05:37:52]   gpu.vkpeak  int8-dotprod = 39281.69 GIOPS 
+[05:37:52]   gpu.vkpeak  copy-h2h = 19.63 GBPS 
+[05:37:52]   gpu.vkpeak  copy-h2d = 20.46 GBPS 
+[05:37:52]   gpu.vkpeak  copy-d2h = 21.62 GBPS 
+[05:37:52]   gpu.vkpeak  copy-d2d = 386.72 GBPS 
+[05:37:55] == disk.fio-models
+[05:37:55]   /srv/models on /dev/nvme0n1p2 (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:38:30]   disk.fio-models  seq read 1M QD32 MB/s = 6568 MB/s (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:38:53]   disk.fio-models  seq write 1M QD32 MB/s = 5156 MB/s (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:39:17]   disk.fio-models  rand read 4K QD1 IOPS = 22288 IOPS (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:39:17]   disk.fio-models  rand read 4K QD1 p99 latency us = 43 us (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:39:40]   disk.fio-models  rand read 4K QD32x4 IOPS = 689922 IOPS (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:40:03]   disk.fio-models  rand write 4K QD1 IOPS = 52253 IOPS (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:40:03]   disk.fio-models  rand write 4K QD1 p99 latency us = 17 us (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:40:27]   disk.fio-models  rand write 4K QD32x4 IOPS = 441613 IOPS (Samsung SSD 980 PRO with Heatsink 1TB)
+[05:40:27] SKIP disk.kv-cache: no directory /srv/kv-cache
+[05:40:27] == disk.model-load
+[05:40:54]   disk.model-load  cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s = 8.421 s 
+[05:40:54]   disk.model-load  cold read GB/s = 2.36 GB/s 
+[05:41:06]   disk.model-load  cold read Qwen2.5-32B-Instruct-Q4_K_M.gguf (19.85 GB) s = 8.478 s 
+[05:41:06]   disk.model-load  cold read GB/s = 2.34 GB/s 
+[05:41:06] done
+[05:41:59] NOTE GPU power cap 200 W (normally 200 W) for: inventory
+[05:41:59] benchkit run on compute-machine-01: inventory  ->  /home/ubuntu/benchkit/results/3990X-radeon7-2026-12-01
+[05:41:59] threads 128, cores 64, thread list: 1 2 4 8 16 32 64 128 
+[05:41:59] == inventory
+[05:42:01]   AMD Ryzen Threadripper 3990X 64-Core Processor | 126 GB: 4 x 32 GB Unknown F4-4000C18-32GTZR @ 3600 MT/s (BIOS reports the 1800 MHz clock) | AMD Radeon VII (RADV VEGA20)
+[05:42:01] done

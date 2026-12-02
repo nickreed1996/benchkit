@@ -1,0 +1,31 @@
+amdgpu-pci-2300
+Adapter: PCI adapter
+vddgfx:      737.00 mV 
+fan1:         861 RPM  (min =    0 RPM, max = 3850 RPM)
+edge:         +37.0°C  (crit = +100.0°C, hyst = -273.1°C)
+                       (emerg = +105.0°C)
+junction:     +41.0°C  (crit = +110.0°C, hyst = -273.1°C)
+                       (emerg = +115.0°C)
+mem:          +39.0°C  (crit = +94.0°C, hyst = -273.1°C)
+                       (emerg = +99.0°C)
+PPT:          29.00 W  (cap = 200.00 W)
+
+nvme-pci-0100
+Adapter: PCI adapter
+Composite:    +52.9°C  (low  = -273.1°C, high = +81.8°C)
+                       (crit = +84.8°C)
+Sensor 1:     +52.9°C  (low  = -273.1°C, high = +65261.8°C)
+Sensor 2:     +59.9°C  (low  = -273.1°C, high = +65261.8°C)
+
+k10temp-pci-00c3
+Adapter: PCI adapter
+Tctl:         +57.9°C  
+Tccd1:        +40.0°C  
+Tccd2:        +38.8°C  
+Tccd3:        +41.5°C  
+Tccd4:        +40.8°C  
+Tccd5:        +42.0°C  
+Tccd6:        +40.5°C  
+Tccd7:        +43.0°C  
+Tccd8:        +45.0°C  
+

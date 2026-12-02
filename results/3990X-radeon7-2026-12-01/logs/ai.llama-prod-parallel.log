@@ -1,0 +1,8 @@
+### 2026-12-02T05:30:41+00:00 ai.llama-prod-parallel
+0.00.310.335 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance
+0.09.884.264 W resolve_fused_ops: layer 3 is assigned to device Vulkan0 but fused top-k mask is assigned to device CPU (usually due to missing support)
+0.09.884.269 W resolve_fused_ops: fused top-k mask not supported, set to disabled
+1.48.099.233 W ~llama_context:    Vulkan0 compute buffer size of 2575.0627 MiB, does not match expectation of 6455.2502 MiB
+{"n_kv_max": 16384, "n_batch": 4096, "n_ubatch": 4096, "flash_attn": 1, "is_pp_shared": 0, "n_gpu_layers": 99, "n_threads": 64, "n_threads_batch": 64, "pp": 2048, "tg": 128, "pl": 1, "n_kv": 2176, "t_pp": 10.553290, "speed_pp": 194.062698, "t_tg": 9.178014, "speed_tg": 13.946373, "t": 19.731304, "speed": 110.281609}
+{"n_kv_max": 16384, "n_batch": 4096, "n_ubatch": 4096, "flash_attn": 1, "is_pp_shared": 0, "n_gpu_layers": 99, "n_threads": 64, "n_threads_batch": 64, "pp": 2048, "tg": 128, "pl": 2, "n_kv": 4352, "t_pp": 15.202497, "speed_pp": 269.429443, "t_tg": 11.867239, "speed_tg": 21.571993, "t": 27.069736, "speed": 160.769943}
+{"n_kv_max": 16384, "n_batch": 4096, "n_ubatch": 4096, "flash_attn": 1, "is_pp_shared": 0, "n_gpu_layers": 99, "n_threads": 64, "n_threads_batch": 64, "pp": 2048, "tg": 128, "pl": 4, "n_kv": 8704, "t_pp": 30.753752, "speed_pp": 266.373993, "t_tg": 19.393667, "speed_tg": 26.400370, "t": 50.147419, "speed": 173.568253}

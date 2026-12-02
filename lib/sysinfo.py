@@ -48,7 +48,12 @@ power = dict(line.split(": ", 1) for line in text("power-settings.txt").splitlin
 dimm_desc = ""
 if dimms:
     d0 = dimms[0]
-    dimm_desc = f"{len(dimms)} x {d0['Size']} {d0['Manufacturer']} {d0['Part Number']} @ {d0['Configured Memory Speed']}"
+    speed = d0["Configured Memory Speed"]
+    # Some BIOSes (MSI TRX40) report the memory clock as the configured speed: 1800 for DDR4-3600.
+    cfg, rated = (re.match(r"(\d+)", s or "") for s in (d0["Configured Memory Speed"], d0["Speed"]))
+    if cfg and rated and abs(2 * int(cfg.group(1)) - int(rated.group(1))) <= 2:
+        speed = f"{2 * int(cfg.group(1))} MT/s (BIOS reports the {cfg.group(1)} MHz clock)"
+    dimm_desc = f"{len(dimms)} x {d0['Size']} {d0['Manufacturer']} {d0['Part Number']} @ {speed}"
 
 out = {
     "cpu": field(lscpu, "Model name"),
